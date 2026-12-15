@@ -4,7 +4,7 @@
 **Hazırlayan(lar):** _Ad Soyad (Öğrenci No)_
 **Ders:** Prompt Engineering, Doç. Dr. M. Erdem İsenkul
 **Tarih:** Aralık 2026
-**Repo:** _GitHub bağlantısı_
+**Repo:** https://github.com/ipekbit/notkocu
 
 ---
 
