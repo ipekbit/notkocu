@@ -1,7 +1,7 @@
 # NotKoçu: Ders Notlarından Sınav Hazırlık Asistanı
 ### Prompt Engineering Dersi Dönem Projesi Raporu
 
-**Hazırlayan(lar):** _Ad Soyad (Öğrenci No)_
+**Hazırlayan:** İpek Selin Yıldız
 **Ders:** Prompt Engineering, Doç. Dr. M. Erdem İsenkul
 **Tarih:** Aralık 2026
 **Repo:** https://github.com/ipekbit/notkocu

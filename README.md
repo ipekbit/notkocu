@@ -16,7 +16,7 @@ NotKoçu, öğrencinin kendi ders notlarını (PDF/TXT ya da yapıştırılmış
 ## Kullanılan Prompt Engineering teknikleri
 
 | Teknik | Nerede |
-|---|---|
+|---|
 | System prompt tasarımı | Tüm v2/v3 promptları, ders şablonu: ROL / GÖREV / BAĞLAM / KISITLAR / ÇIKTI FORMATI / ÖRNEKLER / BAŞARI KRİTERİ |
 | Zero-shot | `quiz_v1`, `ozet_v1`, `quiz_v2` |
 | Role prompting | Öğretim asistanı, ölçme-değerlendirme uzmanı, denetleyici editör rolleri |
@@ -98,6 +98,6 @@ docs/RAPOR.md              Proje raporu
 
 ## Ekip
 
-| Ad Soyad | Öğrenci No |
-|---|---|
-| _Ad Soyad_ | _No_ |
+| Ad Soyad |
+|---|
+| İpek Selin Yıldız |
