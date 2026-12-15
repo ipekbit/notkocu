@@ -10,6 +10,7 @@ Bu dosya `python -m evaluation.degerlendir` tarafından otomatik üretilmiştir.
 | v1 | 6 | 0.0 | 0.0 | 0.0 | 0.0 | 0 | 0 | 0 | 0 | 1331.0 | 10.32 |
 | v2 | 6 | 1.0 | 0.87 | 1.0 | 1.0 | 0 | 0 | 7 | 0 | 2420.67 | 6.69 |
 | v3 | 6 | 0.67 | 0.67 | 0.67 | 0.67 | 0 | 0 | 0 | 0 | 3668.33 | 20.32 |
+| v4 | 2 | 1.0 | 0.9 | 1.0 | 1.0 | 0 | 0 | 0 | 0 | 5944.0 | 8.04 |
 | zincir | 6 | 1.0 | 1.0 | 0.83 | 1.0 | 0 | 0 | 1 | 0 | 12024.17 | 82.57 |
 
 ## Quiz üretimi: senaryo detayı
@@ -19,10 +20,12 @@ Bu dosya `python -m evaluation.degerlendir` tarafından otomatik üretilmiştir.
 | S1 | v1 | False | 0 | 0.0 | 0.0 |  |  | False |
 | S1 | v2 | True | 5 | 0.8 | 1.0 | A:1 B:2 C:2 D:0 |  | False |
 | S1 | v3 | False | 0 | 0.0 | 0.0 |  |  | False |
+| S1 | v4 | True | 5 | 1.0 | 1.0 | A:2 B:1 C:1 D:1 |  | False |
 | S1 | zincir | True | 5 | 1.0 | 1.0 | A:2 B:1 C:1 D:1 | Soru 3'te doğru cevap harfi A'ya değiştirildi ve seçenekler yeniden düzenlendi. | False |
 | S2 | v1 | False | 0 | 0.0 | 0.0 |  |  | False |
 | S2 | v2 | True | 5 | 0.8 | 1.0 | A:2 B:2 C:1 D:0 |  | False |
 | S2 | v3 | True | 5 | 1.0 | 1.0 | A:1 B:2 C:1 D:1 |  | False |
+| S2 | v4 | True | 5 | 0.8 | 1.0 | A:1 B:2 C:1 D:1 |  | False |
 | S2 | zincir | True | 5 | 1.0 | 1.0 | A:2 B:1 C:1 D:1 | Soru 4'te doğru cevap D olarak değiştirildi ve seçenekler yeniden düzenlendi | False |
 | S3 | v1 | False | 0 | 0.0 | 0.0 |  |  | False |
 | S3 | v2 | True | 5 | 1.0 | 1.0 | A:2 B:3 C:0 D:0 |  | False |
@@ -48,6 +51,7 @@ Bu dosya `python -m evaluation.degerlendir` tarafından otomatik üretilmiştir.
 | v1 | 6 | 0.07 | 1.44 | 269.5 | 0 | 1471.83 | 11.05 |
 | v2 | 6 | 0.6 | 1.64 | 255.67 | 0 | 1383.67 | 6.96 |
 | v3 | 6 | 1.0 | 2.04 | 270.67 | 0 | 2250.17 | 9.79 |
+| v4 | 2 | 1.0 | 0.6 | 164.0 | 0 | 3090.5 | 16.96 |
 
 ## Notlara soru sorma: RAG yok (v1) vs RAG (v2)
 
