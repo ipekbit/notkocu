@@ -1,0 +1,23 @@
+{
+  "senaryo": "S1",
+  "gorev": "rag",
+  "versiyon": "v1",
+  "model": "openai/gpt-oss-120b",
+  "cikti": "Calvin döngüsü (karanlık reaksiyonlar) **kloroplastın stroma** adlı bölgesinde gerçekleşir.  \n\n- **Stroma**, tilakoid zarlarının (granüllerin) çevresindeki jel benzeri sıvı dolu alandır.  \n- Işık reaksiyonları sırasında tilakoid zarlarında üretilen ATP ve NADPH, stroma içinde Calvin döngüsüne girerek karbondioksiti (CO₂) glikoza dönüştürür.  \n\nDolayısıyla, Calvin döngüsü tilakoid zarlarının dışındaki, kloroplastın içindeki sıvı ortamda (stroma) gerçekleşir.",
+  "veri": null,
+  "adimlar": [
+    {
+      "adim": "rag_cevap_v1",
+      "system": "Sen yardımcı bir asistansın.",
+      "user": "Calvin döngüsü kloroplastın neresinde gerçekleşir?",
+      "cikti": "Calvin döngüsü (karanlık reaksiyonlar) **kloroplastın stroma** adlı bölgesinde gerçekleşir.  \n\n- **Stroma**, tilakoid zarlarının (granüllerin) çevresindeki jel benzeri sıvı dolu alandır.  \n- Işık reaksiyonları sırasında tilakoid zarlarında üretilen ATP ve NADPH, stroma içinde Calvin döngüsüne girerek karbondioksiti (CO₂) glikoza dönüştürür.  \n\nDolayısıyla, Calvin döngüsü tilakoid zarlarının dışındaki, kloroplastın içindeki sıvı ortamda (stroma) gerçekleşir.",
+      "model": "openai/gpt-oss-120b",
+      "input_token": 96,
+      "output_token": 237,
+      "sure_sn": 1.17
+    }
+  ],
+  "toplam_token": 333,
+  "toplam_sure": 1.17,
+  "hata": null
+}

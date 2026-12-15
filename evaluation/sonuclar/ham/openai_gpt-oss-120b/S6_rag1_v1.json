@@ -1,0 +1,23 @@
+{
+  "senaryo": "S6",
+  "gorev": "rag",
+  "versiyon": "v1",
+  "model": "openai/gpt-oss-120b",
+  "cikti": "Yığın (stack) veri yapısı **LIFO (Last‑In‑First‑Out)** prensibiyle çalışır.  \nBu, yığına en son eklenen elemanın, yığından ilk olarak çıkarılacağı anlamına gelir.  \n\n- **Push**: Yeni bir eleman yığının tepesine eklenir.  \n- **Pop**: Yığının tepesindeki (en son eklenen) eleman çıkarılır ve geri döndürülür.  \n- **Peek/Top**: Elemanı çıkarmadan yığının tepesindeki elemanı sadece görüntüler.  \n\nBu basit prensip, fonksiyon çağrılarının yönetimi, geri dönüş (undo) işlemleri, ifadelerin değerlendirilmesi gibi birçok algoritma ve uygulamada yığını temel veri yapısı olarak kullanılmasını sağlar.",
+  "veri": null,
+  "adimlar": [
+    {
+      "adim": "rag_cevap_v1",
+      "system": "Sen yardımcı bir asistansın.",
+      "user": "Yığın hangi prensiple çalışır?",
+      "cikti": "Yığın (stack) veri yapısı **LIFO (Last‑In‑First‑Out)** prensibiyle çalışır.  \nBu, yığına en son eklenen elemanın, yığından ilk olarak çıkarılacağı anlamına gelir.  \n\n- **Push**: Yeni bir eleman yığının tepesine eklenir.  \n- **Pop**: Yığının tepesindeki (en son eklenen) eleman çıkarılır ve geri döndürülür.  \n- **Peek/Top**: Elemanı çıkarmadan yığının tepesindeki elemanı sadece görüntüler.  \n\nBu basit prensip, fonksiyon çağrılarının yönetimi, geri dönüş (undo) işlemleri, ifadelerin değerlendirilmesi gibi birçok algoritma ve uygulamada yığını temel veri yapısı olarak kullanılmasını sağlar.",
+      "model": "openai/gpt-oss-120b",
+      "input_token": 89,
+      "output_token": 234,
+      "sure_sn": 0.67
+    }
+  ],
+  "toplam_token": 323,
+  "toplam_sure": 0.67,
+  "hata": null
+}

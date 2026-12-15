@@ -1,0 +1,23 @@
+{
+  "senaryo": "S3",
+  "gorev": "rag",
+  "versiyon": "v1",
+  "model": "openai/gpt-oss-120b",
+  "cikti": "**Tanzimat Fermânı** (Gülhane Hatt-ı Şerifi) 3 Kasım 1839’da Sultan Abdülmecid I tarafından ilan edilmiştir.  \n\nFermanın **kamuoyuna duyurulması ve okunması** ise o dönemin başbakanı, yani **Büyük Vezir Mustafa Reşid Paşa** tarafından gerçekleştirilmiştir.  \n\n- **Sultan Abdülmecid I**: Fermânı imzalayan ve resmi olarak “veren” otorite.  \n- **Büyük Vezir Mustafa Reşid Paşa**: Fermânı Topkapı Sarayı’nın avlusunda, halkın ve devlet görevlilerinin önünde yüksek sesle okuyan kişi.  \n\nBu okuma, Tanzimat reformlarının başlangıcı olarak geniş bir kitleye duyurulmuş ve Osmanlı Devleti’nde hukuki, idari ve toplumsal alanda köklü değişikliklerin müjdecisi olmuştur.",
+  "veri": null,
+  "adimlar": [
+    {
+      "adim": "rag_cevap_v1",
+      "system": "Sen yardımcı bir asistansın.",
+      "user": "Tanzimat Fermanı'nı kim okumuştur?",
+      "cikti": "**Tanzimat Fermânı** (Gülhane Hatt-ı Şerifi) 3 Kasım 1839’da Sultan Abdülmecid I tarafından ilan edilmiştir.  \n\nFermanın **kamuoyuna duyurulması ve okunması** ise o dönemin başbakanı, yani **Büyük Vezir Mustafa Reşid Paşa** tarafından gerçekleştirilmiştir.  \n\n- **Sultan Abdülmecid I**: Fermânı imzalayan ve resmi olarak “veren” otorite.  \n- **Büyük Vezir Mustafa Reşid Paşa**: Fermânı Topkapı Sarayı’nın avlusunda, halkın ve devlet görevlilerinin önünde yüksek sesle okuyan kişi.  \n\nBu okuma, Tanzimat reformlarının başlangıcı olarak geniş bir kitleye duyurulmuş ve Osmanlı Devleti’nde hukuki, idari ve toplumsal alanda köklü değişikliklerin müjdecisi olmuştur.",
+      "model": "openai/gpt-oss-120b",
+      "input_token": 94,
+      "output_token": 489,
+      "sure_sn": 1.72
+    }
+  ],
+  "toplam_token": 583,
+  "toplam_sure": 1.72,
+  "hata": null
+}

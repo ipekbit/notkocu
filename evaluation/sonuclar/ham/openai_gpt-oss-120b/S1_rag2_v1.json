@@ -1,0 +1,23 @@
+{
+  "senaryo": "S1",
+  "gorev": "rag",
+  "versiyon": "v1",
+  "model": "openai/gpt-oss-120b",
+  "cikti": "Fotosentezin ışık reaksiyonları sırasında su molekülleri (H₂O) fotoliz adı verilen bir süreçle parçalanır. Bu parçalanma, **Fotosistem II** (PSII) içinde gerçekleşir ve şu adımları içerir:\n\n1. **Işık enerjisi** PSII’nin klorofil pigmentleri tarafından emilir.  \n2. Emilen enerji, PSII’nin tepkime merkezi (P680) üzerindeki elektronları yüksek enerjili bir duruma yükseltir.  \n3. Yükselen bu elektronlar, elektron taşıma zincirine (plastoquinon, sitokrom b6f kompleksi vb.) aktarılır.  \n4. Elektronların yerini doldurmak için PSII, suyu oksitleyerek iki hidrojen iyonu (2 H⁺), iki elektron (2 e⁻) ve bir oksijen atomu üretir:\n   \n   \\[\n   2 \\, \\text{H}_2\\text{O} \\;\\longrightarrow\\; 4 \\, \\text{H}^+ + 4 \\, e^- + \\text{O}_2\n   \\]\n\n5. Oluşan **O₂** molekülü (iki oksijen atomunun bir araya gelmesi) serbest bırakılır ve atmosferimize yayılır.  \n6. Hidrojen iyonları (H⁺) ve elektronlar ise daha sonra NADP⁺’yi NADPH’e indirgemek ve ATP sentezlemek için kullanılır; bu enerji taşıyıcıları Calvin döngüsünde (karbon sabitleme aşaması) CO₂’nin organik bileşiklere dönüştürülmesinde görev alır.\n\nDolayısıyla, fotosentezde ortaya çıkan oksijen **su moleküllerinden** gelir; karbondioksit (CO₂) sadece karbon kaynağıdır ve oksijen üretiminde doğrudan bir rol oynamaz. Bu süreç, bitkilerin, alglerin ve bazı bakterilerin oksijen üretiminin temel kaynağını oluşturur.",
+  "veri": null,
+  "adimlar": [
+    {
+      "adim": "rag_cevap_v1",
+      "system": "Sen yardımcı bir asistansın.",
+      "user": "Fotosentezde açığa çıkan oksijen nereden gelir?",
+      "cikti": "Fotosentezin ışık reaksiyonları sırasında su molekülleri (H₂O) fotoliz adı verilen bir süreçle parçalanır. Bu parçalanma, **Fotosistem II** (PSII) içinde gerçekleşir ve şu adımları içerir:\n\n1. **Işık enerjisi** PSII’nin klorofil pigmentleri tarafından emilir.  \n2. Emilen enerji, PSII’nin tepkime merkezi (P680) üzerindeki elektronları yüksek enerjili bir duruma yükseltir.  \n3. Yükselen bu elektronlar, elektron taşıma zincirine (plastoquinon, sitokrom b6f kompleksi vb.) aktarılır.  \n4. Elektronların yerini doldurmak için PSII, suyu oksitleyerek iki hidrojen iyonu (2 H⁺), iki elektron (2 e⁻) ve bir oksijen atomu üretir:\n   \n   \\[\n   2 \\, \\text{H}_2\\text{O} \\;\\longrightarrow\\; 4 \\, \\text{H}^+ + 4 \\, e^- + \\text{O}_2\n   \\]\n\n5. Oluşan **O₂** molekülü (iki oksijen atomunun bir araya gelmesi) serbest bırakılır ve atmosferimize yayılır.  \n6. Hidrojen iyonları (H⁺) ve elektronlar ise daha sonra NADP⁺’yi NADPH’e indirgemek ve ATP sentezlemek için kullanılır; bu enerji taşıyıcıları Calvin döngüsünde (karbon sabitleme aşaması) CO₂’nin organik bileşiklere dönüştürülmesinde görev alır.\n\nDolayısıyla, fotosentezde ortaya çıkan oksijen **su moleküllerinden** gelir; karbondioksit (CO₂) sadece karbon kaynağıdır ve oksijen üretiminde doğrudan bir rol oynamaz. Bu süreç, bitkilerin, alglerin ve bazı bakterilerin oksijen üretiminin temel kaynağını oluşturur.",
+      "model": "openai/gpt-oss-120b",
+      "input_token": 95,
+      "output_token": 536,
+      "sure_sn": 1.5
+    }
+  ],
+  "toplam_token": 631,
+  "toplam_sure": 1.5,
+  "hata": null
+}

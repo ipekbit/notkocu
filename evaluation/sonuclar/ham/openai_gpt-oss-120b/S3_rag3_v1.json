@@ -1,0 +1,23 @@
+{
+  "senaryo": "S3",
+  "gorev": "rag",
+  "versiyon": "v1",
+  "model": "openai/gpt-oss-120b",
+  "cikti": "Kanun‑i Esasi, 1876 yılında kabul edilen Osmanlı anayasası, **130 madde**den oluşur.",
+  "veri": null,
+  "adimlar": [
+    {
+      "adim": "rag_cevap_v1",
+      "system": "Sen yardımcı bir asistansın.",
+      "user": "Kanun-i Esasi kaç maddeden oluşur?",
+      "cikti": "Kanun‑i Esasi, 1876 yılında kabul edilen Osmanlı anayasası, **130 madde**den oluşur.",
+      "model": "openai/gpt-oss-120b",
+      "input_token": 92,
+      "output_token": 146,
+      "sure_sn": 0.41
+    }
+  ],
+  "toplam_token": 238,
+  "toplam_sure": 0.41,
+  "hata": null
+}

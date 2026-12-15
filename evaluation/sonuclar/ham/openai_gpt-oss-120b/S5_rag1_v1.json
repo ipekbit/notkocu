@@ -1,0 +1,23 @@
+{
+  "senaryo": "S5",
+  "gorev": "rag",
+  "versiyon": "v1",
+  "model": "openai/gpt-oss-120b",
+  "cikti": "**Hücre zarı**, temel olarak aşağıdaki bileşenlerden oluşur:\n\n| Bileşen | Yapısı ve Fonksiyonu |\n|---------|----------------------|\n| **Fosfolipit çift tabakası** | Hücre zarının temel iskeletini oluşturur. Her fosfolipit molekülünün bir hidrofilik (su seven) “baş” kısmı ve iki hidrofobik (su sevmeyen) “kuyruk” kısmı vardır. Bu moleküller su içinde kendilerini iki katman hâlinde düzenleyerek zarın akışkan bir yapı kazanmasını sağlar. |\n| **Kolesterol** | Fosfolipit çift tabakasının içinde dağılmıştır. Zarın akışkanlığını (esnekliğini) düzenler; düşük sıcaklıklarda zarın katılaşmasını, yüksek sıcaklıklarda ise çok akışkan hâle gelmesini önler. |\n| **Zar proteinleri** | <ul><li>**İntegral (içten) proteinler**: Zarın içinde gömülü olup, iyon ve molekül taşıma, sinyal iletimi, hücre tanıma gibi görevler yapar.</li><li>**Periferal (yüzeysel) proteinler**: Zarın dış ya da iç yüzeyine bağlanır; hücre iskeletine bağlanma, enzimatik aktiviteler ve hücre sinyallerinin iletilmesinde rol oynar.</li></ul> |\n| **Glikolipitler ve glikoproteinler** | Lipid ya da protein moleküllerine bağlı karbonhidrat zincirlerinden oluşur. Hücre dış yüzeyinde “tanıma” ve “yapışma” işlevleri görür; bağışıklık sistemi, hücre‑hücre etkileşimleri ve sinyalizasyon için kritiktir. |\n| **Su ve iyonlar** | Zarın iki tarafındaki (iç ve dış) sıvı ortamda bulunur; zarın geçirgenliği sayesinde iyon dengesi ve osmotik basınç kontrolü sağlanır. |\n\n### Özet\n- **Fosfolipit çift tabakası** zarın temel yapısını verir.\n- **Kolesterol** akışkanlığı ve stabiliteyi ayarlar.\n- **Proteinler** (integral ve periferal) taşıma, sinyal ve yapısal destek sağlar.\n- **Glikolipitler / glikoproteinler** hücre tanıma ve iletişimde rol oynar.\n- **Su ve iyonlar** zarın iki tarafındaki ortamı oluşturur ve fonksiyonel dengeyi korur.\n\nBu bileşenlerin birlikte çalışması, hücre zarının **seçici geçirgenlik**, **esneklik**, **mekanik dayanıklılık** ve **hücre içi‑dışı iletişim** gibi hayati özelliklerini mümkün kılar.",
+  "veri": null,
+  "adimlar": [
+    {
+      "adim": "rag_cevap_v1",
+      "system": "Sen yardımcı bir asistansın.",
+      "user": "Hücre zarı neyden oluşur?",
+      "cikti": "**Hücre zarı**, temel olarak aşağıdaki bileşenlerden oluşur:\n\n| Bileşen | Yapısı ve Fonksiyonu |\n|---------|----------------------|\n| **Fosfolipit çift tabakası** | Hücre zarının temel iskeletini oluşturur. Her fosfolipit molekülünün bir hidrofilik (su seven) “baş” kısmı ve iki hidrofobik (su sevmeyen) “kuyruk” kısmı vardır. Bu moleküller su içinde kendilerini iki katman hâlinde düzenleyerek zarın akışkan bir yapı kazanmasını sağlar. |\n| **Kolesterol** | Fosfolipit çift tabakasının içinde dağılmıştır. Zarın akışkanlığını (esnekliğini) düzenler; düşük sıcaklıklarda zarın katılaşmasını, yüksek sıcaklıklarda ise çok akışkan hâle gelmesini önler. |\n| **Zar proteinleri** | <ul><li>**İntegral (içten) proteinler**: Zarın içinde gömülü olup, iyon ve molekül taşıma, sinyal iletimi, hücre tanıma gibi görevler yapar.</li><li>**Periferal (yüzeysel) proteinler**: Zarın dış ya da iç yüzeyine bağlanır; hücre iskeletine bağlanma, enzimatik aktiviteler ve hücre sinyallerinin iletilmesinde rol oynar.</li></ul> |\n| **Glikolipitler ve glikoproteinler** | Lipid ya da protein moleküllerine bağlı karbonhidrat zincirlerinden oluşur. Hücre dış yüzeyinde “tanıma” ve “yapışma” işlevleri görür; bağışıklık sistemi, hücre‑hücre etkileşimleri ve sinyalizasyon için kritiktir. |\n| **Su ve iyonlar** | Zarın iki tarafındaki (iç ve dış) sıvı ortamda bulunur; zarın geçirgenliği sayesinde iyon dengesi ve osmotik basınç kontrolü sağlanır. |\n\n### Özet\n- **Fosfolipit çift tabakası** zarın temel yapısını verir.\n- **Kolesterol** akışkanlığı ve stabiliteyi ayarlar.\n- **Proteinler** (integral ve periferal) taşıma, sinyal ve yapısal destek sağlar.\n- **Glikolipitler / glikoproteinler** hücre tanıma ve iletişimde rol oynar.\n- **Su ve iyonlar** zarın iki tarafındaki ortamı oluşturur ve fonksiyonel dengeyi korur.\n\nBu bileşenlerin birlikte çalışması, hücre zarının **seçici geçirgenlik**, **esneklik**, **mekanik dayanıklılık** ve **hücre içi‑dışı iletişim** gibi hayati özelliklerini mümkün kılar.",
+      "model": "openai/gpt-oss-120b",
+      "input_token": 91,
+      "output_token": 693,
+      "sure_sn": 1.77
+    }
+  ],
+  "toplam_token": 784,
+  "toplam_sure": 1.77,
+  "hata": null
+}

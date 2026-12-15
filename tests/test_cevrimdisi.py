@@ -59,7 +59,8 @@ def test_tum_prompt_dosyalari_yuklenir_ve_doldurulur():
         if dosya.name == "README.md":
             continue
         system, user = hazirla(dosya.stem, NOTLAR="NOT", SORU_SAYISI=5, KAVRAMLAR="K",
-                               TASLAK="T", BAGLAM="B", SORU="S")
+                               TASLAK="T", BAGLAM="B", SORU="S",
+                               MAX_KELIME=1, MAX_KAVRAM=1, MAX_MADDE=1, MAX_KART=1)
         assert user, dosya.name
         assert "{{" not in system + user, f"{dosya.name}: doldurulmamış yer tutucu"
 
@@ -89,3 +90,45 @@ def test_senaryo_dosyasi_gecerli():
     veri = json.loads(SENARYO_DOSYASI.read_text(encoding="utf-8"))
     for s in veri["senaryolar"]:
         assert (KLASOR / "senaryolar" / s["dosya"]).exists()
+
+
+def test_ayni_alintiya_dayanan_soru_sayilir():
+    s2 = dict(IYI_SORU, id=2, soru="Yığının çalışma prensibi nedir?")  # aynı alıntı
+    m = quiz_degerlendir({"uyari": None, "sorular": [IYI_SORU, s2]}, NOTLAR, 2)
+    assert m["ayni_alintiya_dayanan"] == 1
+
+
+def test_ozet_sinirlari():
+    from core.gorevler import ozet_sinirlari
+    s = ozet_sinirlari("kelime " * 300)
+    assert s["MAX_KELIME"] == 150 and s["MAX_KART"] == 3
+    assert ozet_sinirlari("kısa not")["MAX_KELIME"] == 80
+
+
+def test_v4_sema_hatasinda_yedek_moda_gecer():
+    """Groq json_validate_failed verirse v4 iki kez strict dener, sonra JSON moduna düşer."""
+    import types
+    import httpx
+    from groq import BadRequestError
+    from core.gorevler import quiz_uret
+
+    cagrilar = []
+
+    class SahteIstemci:
+        def __init__(self):
+            self.chat = types.SimpleNamespace(completions=self)
+
+        def create(self, **kw):
+            cagrilar.append(kw["response_format"]["type"])
+            if kw["response_format"]["type"] == "json_schema":
+                yanit = httpx.Response(400, request=httpx.Request("POST", "https://x"))
+                raise BadRequestError("json_validate_failed", response=yanit, body=None)
+            icerik = json.dumps({"uyari": None, "sorular": [IYI_SORU]}, ensure_ascii=False)
+            return types.SimpleNamespace(
+                choices=[types.SimpleNamespace(message=types.SimpleNamespace(content=icerik))],
+                usage=types.SimpleNamespace(prompt_tokens=10, completion_tokens=5))
+
+    sonuc = quiz_uret(SahteIstemci(), NOTLAR, 1, "v4", "openai/gpt-oss-120b")
+    assert cagrilar == ["json_schema", "json_schema", "json_object"]
+    assert sonuc.veri["sorular"][0]["dogru_cevap"] == "B"
+    assert sonuc.adimlar[-1]["adim"] == "quiz_v4_json_modu_yedek"

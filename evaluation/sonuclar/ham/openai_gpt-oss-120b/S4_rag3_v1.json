@@ -1,0 +1,23 @@
+{
+  "senaryo": "S4",
+  "gorev": "rag",
+  "versiyon": "v1",
+  "model": "openai/gpt-oss-120b",
+  "cikti": "2024 yılının sonunda Türkiye İstatistik Kurumu (TÜİK) tarafından yayımlanan Tüketici Fiyat Endeksi (TÜFE) verilerine göre, **yıllık enflasyon oranı %58,2** olarak gerçekleşti. Bu oran, 2024 Aralık ayı itibarıyla bir önceki yılın aynı ayına göre fiyatların yüzde 58,2 artmış olduğunu gösterir.\n\n**Kaynak:** TÜİK – “Tüketici Fiyat Endeksi (TÜFE) – Yıllık Değişim” (2024 Aralık verileri).  \n\n*Not:* Yıllık enflasyon oranı, yıl içinde aylık değişimlerin ortalaması değil, yılın son ayındaki (Aralık 2024) bir önceki yılın aynı ayına göre yüzde değişim olarak raporlanır. Bu nedenle, 2024 yılının tamamına dair “ortalama” bir değer yerine, yıl sonu (Aralık) verisi en yaygın referans noktasıdır.",
+  "veri": null,
+  "adimlar": [
+    {
+      "adim": "rag_cevap_v1",
+      "system": "Sen yardımcı bir asistansın.",
+      "user": "2024 yılında Türkiye'nin yıllık enflasyon oranı kaçtı?",
+      "cikti": "2024 yılının sonunda Türkiye İstatistik Kurumu (TÜİK) tarafından yayımlanan Tüketici Fiyat Endeksi (TÜFE) verilerine göre, **yıllık enflasyon oranı %58,2** olarak gerçekleşti. Bu oran, 2024 Aralık ayı itibarıyla bir önceki yılın aynı ayına göre fiyatların yüzde 58,2 artmış olduğunu gösterir.\n\n**Kaynak:** TÜİK – “Tüketici Fiyat Endeksi (TÜFE) – Yıllık Değişim” (2024 Aralık verileri).  \n\n*Not:* Yıllık enflasyon oranı, yıl içinde aylık değişimlerin ortalaması değil, yılın son ayındaki (Aralık 2024) bir önceki yılın aynı ayına göre yüzde değişim olarak raporlanır. Bu nedenle, 2024 yılının tamamına dair “ortalama” bir değer yerine, yıl sonu (Aralık) verisi en yaygın referans noktasıdır.",
+      "model": "openai/gpt-oss-120b",
+      "input_token": 96,
+      "output_token": 517,
+      "sure_sn": 1.45
+    }
+  ],
+  "toplam_token": 613,
+  "toplam_sure": 1.45,
+  "hata": null
+}

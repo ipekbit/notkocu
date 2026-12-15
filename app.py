@@ -48,7 +48,7 @@ with st.sidebar:
              "her seferinde girmeniz gerekmez.",
     )
     model = st.selectbox("Model", MODELLER, index=MODELLER.index(VARSAYILAN_MODEL))
-    versiyon = st.radio("Prompt versiyonu", VERSIYONLAR, index=2, horizontal=True)
+    versiyon = st.radio("Prompt versiyonu", VERSIYONLAR, index=3, horizontal=True)
     st.caption(VERSIYON_ACIKLAMALARI[versiyon])
     temperature = st.slider("Temperature", 0.0, 1.0, 0.3, 0.1,
                             help="Düşük değer: tutarlı, tekrarlanabilir çıktı")
@@ -237,7 +237,7 @@ with sekme_lab:
         c1, c2, c3 = st.columns(3)
         gorev = c1.selectbox("Görev", ["Quiz", "Özet"])
         sol_v = c2.selectbox("Sol", VERSIYONLAR + (["zincir"] if gorev == "Quiz" else []), index=0)
-        sag_v = c3.selectbox("Sağ", VERSIYONLAR + (["zincir"] if gorev == "Quiz" else []), index=2)
+        sag_v = c3.selectbox("Sağ", VERSIYONLAR + (["zincir"] if gorev == "Quiz" else []), index=3)
 
         if st.button("Karşılaştır", type="primary"):
             istemci = istemci_al()

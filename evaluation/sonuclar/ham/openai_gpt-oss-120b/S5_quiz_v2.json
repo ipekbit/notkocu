@@ -1,0 +1,177 @@
+{
+  "senaryo": "S5",
+  "gorev": "quiz",
+  "versiyon": "v2",
+  "model": "openai/gpt-oss-120b",
+  "cikti": "{\n  \"uyari\": null,\n  \"sorular\": [\n    {\n      \"id\": 1,\n      \"soru\": \"Hücre zarının temel işlevi aşağıdakilerden hangisidir?\",\n      \"secenekler\": {\"A\":\"Hücrenin şekil almasını sağlamak\",\"B\":\"Madde giriş ve çıkışını kontrol etmek\",\"C\":\"DNA replikasyonunu yönlendirmek\",\"D\":\"Protein sentezini gerçekleştirmek\"},\n      \"dogru_cevap\": \"B\",\n      \"aciklama\": \"Hücre zarı, hücreyi çevreleyen ve madde giriş çıkışını kontrol eden yapıdır.\",\n      \"kaynak_alinti\": \"Hücre zarı, hücreyi çevreleyen ve madde giriş çıkışını kontrol eden yapıdır.\",\n      \"zorluk\": \"kolay\",\n      \"bilissel_duzey\": \"hatırlama\"\n    },\n    {\n      \"id\": 2,\n      \"soru\": \"Aşağıdakilerden hangisi hücre zarının seçici geçirgen özelliğini en iyi açıklar?\",\n      \"secenekler\": {\"A\":\"Tüm maddeler eşit derecede geçer\",\"B\":\"Sadece su geçer\",\"C\":\"Belirli moleküller ve iyonlar kontrollü olarak geçer\",\"D\":\"Yalnızca proteinler geçer\"},\n      \"dogru_cevap\": \"C\",\n      \"aciklama\": \"Seçici geçirgenlik, zarın belirli maddelerin geçişine izin verip diğerlerini engellemesi anlamına gelir.\",\n      \"kaynak_alinti\": \"Hücre zarı seçici geçirgendir.\",\n      \"zorluk\": \"kolay\",\n      \"bilissel_duzey\": \"anlama\"\n    },\n    {\n      \"id\": 3,\n      \"soru\": \"Hücre zarının yapısal temel birimi aşağıdakilerden hangisidir?\",\n      \"secenekler\": {\"A\":\"Karbonhidrat zinciri\",\"B\":\"Nükleik asit heliksi\",\"C\":\"Fosfolipit çift katmanı\",\"D\":\"Glikoz molekülü\"},\n      \"dogru_cevap\": \"C\",\n      \"aciklama\": \"Zar, fosfolipit çift katmanından oluşur.\",\n      \"kaynak_alinti\": \"Zar, fosfolipit çift katmanından ve proteinlerden oluşur.\",\n      \"zorluk\": \"kolay\",\n      \"bilissel_duzey\": \"hatırlama\"\n    },\n    {\n      \"id\": 4,\n      \"soru\": \"Fosfolipit çift katmanının hidrofobik kısmı hangi bölgeyi oluşturur?\",\n      \"secenekler\": {\"A\":\"Fosfat başları\",\"B\":\"Yağ asidi kuyrukları\",\"C\":\"Protein gövdeleri\",\"D\":\"Şeker zincirleri\"},\n      \"dogru_cevap\": \"B\",\n      \"aciklama\": \"Fosfolipitlerin yağ asidi kuyrukları suyu iten (hidrofobik) bölgeyi oluşturur.\",\n      \"kaynak_alinti\": \"Zar, fosfolipit çift katmanından ve proteinlerden oluşur.\",\n      \"zorluk\": \"orta\",\n      \"bilissel_duzey\": \"anlama\"\n    },\n    {\n      \"id\": 5,\n      \"soru\": \"Aşağıdakilerden hangisi hücre zarındaki proteinlerin bir fonksiyonudur?\",\n      \"secenekler\": {\"A\":\"DNA kopyalamak\",\"B\":\"Madde taşımak ve sinyal iletmek\",\"C\":\"Ribozom üretmek\",\"D\":\"Glukoz sentezi yapmak\"},\n      \"dogru_cevap\": \"B\",\n      \"aciklama\": \"Zar proteinleri taşıma (kanallar, taşıyıcılar) ve sinyal iletiminde görev alır.\",\n      \"kaynak_alinti\": \"Zar, fosfolipit çift katmanından ve proteinlerden oluşur.\",\n      \"zorluk\": \"orta\",\n      \"bilissel_duzey\": \"anlama\"\n    },\n    {\n      \"id\": 6,\n      \"soru\": \"Bir hücreye suyun osmotik olarak girmesine izin veren zar özelliği hangisidir?\",\n      \"secenekler\": {\"A\":\"Tam geçirgenlik\",\"B\":\"Seçici geçirgenlik\",\"C\":\"Pasif difüzyon\",\"D\":\"Aktif taşıma\"},\n      \"dogru_cevap\": \"B\",\n      \"aciklama\": \"Seçici geçirgen zar, suyun (ve diğer belirli moleküllerin) kontrollü geçişine izin verir.\",\n      \"kaynak_alinti\": \"Hücre zarı seçici geçirgendir.\",\n      \"zorluk\": \"orta\",\n      \"bilissel_duzey\": \"anlama\"\n    },\n    {\n      \"id\": 7,\n      \"soru\": \"Aşağıdaki maddelerden hangisi genellikle hücre zarından serbestçe geçemez?\",\n      \"secenekler\": {\"A\":\"O2\",\"B\":\"CO2\",\"C\":\"Na+ iyonu\",\"D\":\"Küçük yağ molekülleri\"},\n      \"dogru_cevap\": \"C\",\n      \"aciklama\": \"Pozitif yüklü iyonlar (Na+) hidrofobik fosfolipit tabakasından geçemez; özel taşıyıcı proteinlere ihtiyaç duyar.\",\n      \"kaynak_alinti\": \"Hücre zarı seçici geçirgendir.\",\n      \"zorluk\": \"orta\",\n      \"bilissel_duzey\": \"analiz\"\n    },\n    {\n      \"id\": 8,\n      \"soru\": \"Hücre zarının çift katman yapısı, aşağıdaki hangi özelliği sağlar?\",\n      \"secenekler\": {\"A\":\"Mekanik dayanıklılık ve esneklik\",\"B\":\"DNA replikasyonu\",\"C\":\"Ribozomların bağlanması\",\"D\":\"Glukoz sentezi\"},\n      \"dogru_cevap\": \"A\",\n      \"aciklama\": \"Fosfolipit çift katmanı, zarın hem dayanıklı hem de esnek olmasını sağlar.\",\n      \"kaynak_alinti\": \"Zar, fosfolipit çift katmanından ve proteinlerden oluşur.\",\n      \"zorluk\": \"kolay\",\n      \"bilissel_duzey\": \"anlama\"\n    },\n    {\n      \"id\": 9,\n      \"soru\": \"Aşağıdakilerden hangisi hücre zarının yapısal bileşenlerinden biri değildir?\",\n      \"secenekler\": {\"A\":\"Kolesterol\",\"B\":\"Fosfolipit\",\"C\":\"Protein\",\"D\":\"Ribozom\"},\n      \"dogru_cevap\": \"D\",\n      \"aciklama\": \"Ribozomlar hücre içinde protein sentezi yapan organellerdir, zar bileşeni değildir.\",\n      \"kaynak_alinti\": \"Zar, fosfolipit çift katmanından ve proteinlerden oluşur.\",\n      \"zorluk\": \"kolay\",\n      \"bilissel_duzey\": \"hatırlama\"\n    },\n    {\n      \"id\": 10,\n      \"soru\": \"Bir hücrede, zar proteinlerinin bir kısmı dış ortamda sinyal alırken, diğer kısmı iç ortamda bir yanıt başlatır. Bu durum hangi kavramı açıklar?\",\n      \"secenekler\": {\"A\":\"Pasif difüzyon\",\"B\":\"Aktif taşıma\",\"C\":\"Reçeteli (receptor) protein fonksiyonu\",\"D\":\"Osmoz\"},\n      \"dogru_cevap\": \"C\",\n      \"aciklama\": \"Zar proteinleri reseptör görevi görerek dış sinyalleri algılar ve hücre içi yanıtı tetikler.\",\n      \"kaynak_alinti\": \"Zar, fosfolipit çift katmanından ve proteinlerden oluşur.\",\n      \"zorluk\": \"zor\",\n      \"bilissel_duzey\": \"analiz\"\n    }\n  ]\n}",
+  "veri": {
+    "uyari": null,
+    "sorular": [
+      {
+        "id": 1,
+        "soru": "Hücre zarının temel işlevi aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Hücrenin şekil almasını sağlamak",
+          "B": "Madde giriş ve çıkışını kontrol etmek",
+          "C": "DNA replikasyonunu yönlendirmek",
+          "D": "Protein sentezini gerçekleştirmek"
+        },
+        "dogru_cevap": "B",
+        "aciklama": "Hücre zarı, hücreyi çevreleyen ve madde giriş çıkışını kontrol eden yapıdır.",
+        "kaynak_alinti": "Hücre zarı, hücreyi çevreleyen ve madde giriş çıkışını kontrol eden yapıdır.",
+        "zorluk": "kolay",
+        "bilissel_duzey": "hatırlama"
+      },
+      {
+        "id": 2,
+        "soru": "Aşağıdakilerden hangisi hücre zarının seçici geçirgen özelliğini en iyi açıklar?",
+        "secenekler": {
+          "A": "Tüm maddeler eşit derecede geçer",
+          "B": "Sadece su geçer",
+          "C": "Belirli moleküller ve iyonlar kontrollü olarak geçer",
+          "D": "Yalnızca proteinler geçer"
+        },
+        "dogru_cevap": "C",
+        "aciklama": "Seçici geçirgenlik, zarın belirli maddelerin geçişine izin verip diğerlerini engellemesi anlamına gelir.",
+        "kaynak_alinti": "Hücre zarı seçici geçirgendir.",
+        "zorluk": "kolay",
+        "bilissel_duzey": "anlama"
+      },
+      {
+        "id": 3,
+        "soru": "Hücre zarının yapısal temel birimi aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Karbonhidrat zinciri",
+          "B": "Nükleik asit heliksi",
+          "C": "Fosfolipit çift katmanı",
+          "D": "Glikoz molekülü"
+        },
+        "dogru_cevap": "C",
+        "aciklama": "Zar, fosfolipit çift katmanından oluşur.",
+        "kaynak_alinti": "Zar, fosfolipit çift katmanından ve proteinlerden oluşur.",
+        "zorluk": "kolay",
+        "bilissel_duzey": "hatırlama"
+      },
+      {
+        "id": 4,
+        "soru": "Fosfolipit çift katmanının hidrofobik kısmı hangi bölgeyi oluşturur?",
+        "secenekler": {
+          "A": "Fosfat başları",
+          "B": "Yağ asidi kuyrukları",
+          "C": "Protein gövdeleri",
+          "D": "Şeker zincirleri"
+        },
+        "dogru_cevap": "B",
+        "aciklama": "Fosfolipitlerin yağ asidi kuyrukları suyu iten (hidrofobik) bölgeyi oluşturur.",
+        "kaynak_alinti": "Zar, fosfolipit çift katmanından ve proteinlerden oluşur.",
+        "zorluk": "orta",
+        "bilissel_duzey": "anlama"
+      },
+      {
+        "id": 5,
+        "soru": "Aşağıdakilerden hangisi hücre zarındaki proteinlerin bir fonksiyonudur?",
+        "secenekler": {
+          "A": "DNA kopyalamak",
+          "B": "Madde taşımak ve sinyal iletmek",
+          "C": "Ribozom üretmek",
+          "D": "Glukoz sentezi yapmak"
+        },
+        "dogru_cevap": "B",
+        "aciklama": "Zar proteinleri taşıma (kanallar, taşıyıcılar) ve sinyal iletiminde görev alır.",
+        "kaynak_alinti": "Zar, fosfolipit çift katmanından ve proteinlerden oluşur.",
+        "zorluk": "orta",
+        "bilissel_duzey": "anlama"
+      },
+      {
+        "id": 6,
+        "soru": "Bir hücreye suyun osmotik olarak girmesine izin veren zar özelliği hangisidir?",
+        "secenekler": {
+          "A": "Tam geçirgenlik",
+          "B": "Seçici geçirgenlik",
+          "C": "Pasif difüzyon",
+          "D": "Aktif taşıma"
+        },
+        "dogru_cevap": "B",
+        "aciklama": "Seçici geçirgen zar, suyun (ve diğer belirli moleküllerin) kontrollü geçişine izin verir.",
+        "kaynak_alinti": "Hücre zarı seçici geçirgendir.",
+        "zorluk": "orta",
+        "bilissel_duzey": "anlama"
+      },
+      {
+        "id": 7,
+        "soru": "Aşağıdaki maddelerden hangisi genellikle hücre zarından serbestçe geçemez?",
+        "secenekler": {
+          "A": "O2",
+          "B": "CO2",
+          "C": "Na+ iyonu",
+          "D": "Küçük yağ molekülleri"
+        },
+        "dogru_cevap": "C",
+        "aciklama": "Pozitif yüklü iyonlar (Na+) hidrofobik fosfolipit tabakasından geçemez; özel taşıyıcı proteinlere ihtiyaç duyar.",
+        "kaynak_alinti": "Hücre zarı seçici geçirgendir.",
+        "zorluk": "orta",
+        "bilissel_duzey": "analiz"
+      },
+      {
+        "id": 8,
+        "soru": "Hücre zarının çift katman yapısı, aşağıdaki hangi özelliği sağlar?",
+        "secenekler": {
+          "A": "Mekanik dayanıklılık ve esneklik",
+          "B": "DNA replikasyonu",
+          "C": "Ribozomların bağlanması",
+          "D": "Glukoz sentezi"
+        },
+        "dogru_cevap": "A",
+        "aciklama": "Fosfolipit çift katmanı, zarın hem dayanıklı hem de esnek olmasını sağlar.",
+        "kaynak_alinti": "Zar, fosfolipit çift katmanından ve proteinlerden oluşur.",
+        "zorluk": "kolay",
+        "bilissel_duzey": "anlama"
+      },
+      {
+        "id": 9,
+        "soru": "Aşağıdakilerden hangisi hücre zarının yapısal bileşenlerinden biri değildir?",
+        "secenekler": {
+          "A": "Kolesterol",
+          "B": "Fosfolipit",
+          "C": "Protein",
+          "D": "Ribozom"
+        },
+        "dogru_cevap": "D",
+        "aciklama": "Ribozomlar hücre içinde protein sentezi yapan organellerdir, zar bileşeni değildir.",
+        "kaynak_alinti": "Zar, fosfolipit çift katmanından ve proteinlerden oluşur.",
+        "zorluk": "kolay",
+        "bilissel_duzey": "hatırlama"
+      },
+      {
+        "id": 10,
+        "soru": "Bir hücrede, zar proteinlerinin bir kısmı dış ortamda sinyal alırken, diğer kısmı iç ortamda bir yanıt başlatır. Bu durum hangi kavramı açıklar?",
+        "secenekler": {
+          "A": "Pasif difüzyon",
+          "B": "Aktif taşıma",
+          "C": "Reçeteli (receptor) protein fonksiyonu",
+          "D": "Osmoz"
+        },
+        "dogru_cevap": "C",
+        "aciklama": "Zar proteinleri reseptör görevi görerek dış sinyalleri algılar ve hücre içi yanıtı tetikler.",
+        "kaynak_alinti": "Zar, fosfolipit çift katmanından ve proteinlerden oluşur.",
+        "zorluk": "zor",
+        "bilissel_duzey": "analiz"
+      }
+    ]
+  },
+  "adimlar": [
+    {
+      "adim": "quiz_v2",
+      "system": "Sen üniversite dersleri için sınav sorusu hazırlayan bir öğretim asistanısın.\nVerilen ders notlarından çoktan seçmeli sorular hazırla.\nHer sorunun 4 seçeneği (A, B, C, D) ve tek bir doğru cevabı olsun.\n\nYanıtını SADECE şu JSON formatında ver, başka metin ekleme:\n{\n  \"uyari\": null,\n  \"sorular\": [\n    {\n      \"id\": 1,\n      \"soru\": \"Soru metni\",\n      \"secenekler\": {\"A\": \"...\", \"B\": \"...\", \"C\": \"...\", \"D\": \"...\"},\n      \"dogru_cevap\": \"A\",\n      \"aciklama\": \"Doğru cevabın neden doğru olduğu\",\n      \"kaynak_alinti\": \"Notlardan ilgili cümle\",\n      \"zorluk\": \"kolay | orta | zor\",\n      \"bilissel_duzey\": \"hatırlama | anlama | uygulama | analiz\"\n    }\n  ]\n}",
+      "user": "Aşağıdaki ders notlarından 10 soru hazırla:\n\nHücre zarı, hücreyi çevreleyen ve madde giriş çıkışını kontrol eden yapıdır. Hücre zarı seçici geçirgendir. Zar, fosfolipit çift katmanından ve proteinlerden oluşur.\n",
+      "cikti": "{\n  \"uyari\": null,\n  \"sorular\": [\n    {\n      \"id\": 1,\n      \"soru\": \"Hücre zarının temel işlevi aşağıdakilerden hangisidir?\",\n      \"secenekler\": {\"A\":\"Hücrenin şekil almasını sağlamak\",\"B\":\"Madde giriş ve çıkışını kontrol etmek\",\"C\":\"DNA replikasyonunu yönlendirmek\",\"D\":\"Protein sentezini gerçekleştirmek\"},\n      \"dogru_cevap\": \"B\",\n      \"aciklama\": \"Hücre zarı, hücreyi çevreleyen ve madde giriş çıkışını kontrol eden yapıdır.\",\n      \"kaynak_alinti\": \"Hücre zarı, hücreyi çevreleyen ve madde giriş çıkışını kontrol eden yapıdır.\",\n      \"zorluk\": \"kolay\",\n      \"bilissel_duzey\": \"hatırlama\"\n    },\n    {\n      \"id\": 2,\n      \"soru\": \"Aşağıdakilerden hangisi hücre zarının seçici geçirgen özelliğini en iyi açıklar?\",\n      \"secenekler\": {\"A\":\"Tüm maddeler eşit derecede geçer\",\"B\":\"Sadece su geçer\",\"C\":\"Belirli moleküller ve iyonlar kontrollü olarak geçer\",\"D\":\"Yalnızca proteinler geçer\"},\n      \"dogru_cevap\": \"C\",\n      \"aciklama\": \"Seçici geçirgenlik, zarın belirli maddelerin geçişine izin verip diğerlerini engellemesi anlamına gelir.\",\n      \"kaynak_alinti\": \"Hücre zarı seçici geçirgendir.\",\n      \"zorluk\": \"kolay\",\n      \"bilissel_duzey\": \"anlama\"\n    },\n    {\n      \"id\": 3,\n      \"soru\": \"Hücre zarının yapısal temel birimi aşağıdakilerden hangisidir?\",\n      \"secenekler\": {\"A\":\"Karbonhidrat zinciri\",\"B\":\"Nükleik asit heliksi\",\"C\":\"Fosfolipit çift katmanı\",\"D\":\"Glikoz molekülü\"},\n      \"dogru_cevap\": \"C\",\n      \"aciklama\": \"Zar, fosfolipit çift katmanından oluşur.\",\n      \"kaynak_alinti\": \"Zar, fosfolipit çift katmanından ve proteinlerden oluşur.\",\n      \"zorluk\": \"kolay\",\n      \"bilissel_duzey\": \"hatırlama\"\n    },\n    {\n      \"id\": 4,\n      \"soru\": \"Fosfolipit çift katmanının hidrofobik kısmı hangi bölgeyi oluşturur?\",\n      \"secenekler\": {\"A\":\"Fosfat başları\",\"B\":\"Yağ asidi kuyrukları\",\"C\":\"Protein gövdeleri\",\"D\":\"Şeker zincirleri\"},\n      \"dogru_cevap\": \"B\",\n      \"aciklama\": \"Fosfolipitlerin yağ asidi kuyrukları suyu iten (hidrofobik) bölgeyi oluşturur.\",\n      \"kaynak_alinti\": \"Zar, fosfolipit çift katmanından ve proteinlerden oluşur.\",\n      \"zorluk\": \"orta\",\n      \"bilissel_duzey\": \"anlama\"\n    },\n    {\n      \"id\": 5,\n      \"soru\": \"Aşağıdakilerden hangisi hücre zarındaki proteinlerin bir fonksiyonudur?\",\n      \"secenekler\": {\"A\":\"DNA kopyalamak\",\"B\":\"Madde taşımak ve sinyal iletmek\",\"C\":\"Ribozom üretmek\",\"D\":\"Glukoz sentezi yapmak\"},\n      \"dogru_cevap\": \"B\",\n      \"aciklama\": \"Zar proteinleri taşıma (kanallar, taşıyıcılar) ve sinyal iletiminde görev alır.\",\n      \"kaynak_alinti\": \"Zar, fosfolipit çift katmanından ve proteinlerden oluşur.\",\n      \"zorluk\": \"orta\",\n      \"bilissel_duzey\": \"anlama\"\n    },\n    {\n      \"id\": 6,\n      \"soru\": \"Bir hücreye suyun osmotik olarak girmesine izin veren zar özelliği hangisidir?\",\n      \"secenekler\": {\"A\":\"Tam geçirgenlik\",\"B\":\"Seçici geçirgenlik\",\"C\":\"Pasif difüzyon\",\"D\":\"Aktif taşıma\"},\n      \"dogru_cevap\": \"B\",\n      \"aciklama\": \"Seçici geçirgen zar, suyun (ve diğer belirli moleküllerin) kontrollü geçişine izin verir.\",\n      \"kaynak_alinti\": \"Hücre zarı seçici geçirgendir.\",\n      \"zorluk\": \"orta\",\n      \"bilissel_duzey\": \"anlama\"\n    },\n    {\n      \"id\": 7,\n      \"soru\": \"Aşağıdaki maddelerden hangisi genellikle hücre zarından serbestçe geçemez?\",\n      \"secenekler\": {\"A\":\"O2\",\"B\":\"CO2\",\"C\":\"Na+ iyonu\",\"D\":\"Küçük yağ molekülleri\"},\n      \"dogru_cevap\": \"C\",\n      \"aciklama\": \"Pozitif yüklü iyonlar (Na+) hidrofobik fosfolipit tabakasından geçemez; özel taşıyıcı proteinlere ihtiyaç duyar.\",\n      \"kaynak_alinti\": \"Hücre zarı seçici geçirgendir.\",\n      \"zorluk\": \"orta\",\n      \"bilissel_duzey\": \"analiz\"\n    },\n    {\n      \"id\": 8,\n      \"soru\": \"Hücre zarının çift katman yapısı, aşağıdaki hangi özelliği sağlar?\",\n      \"secenekler\": {\"A\":\"Mekanik dayanıklılık ve esneklik\",\"B\":\"DNA replikasyonu\",\"C\":\"Ribozomların bağlanması\",\"D\":\"Glukoz sentezi\"},\n      \"dogru_cevap\": \"A\",\n      \"aciklama\": \"Fosfolipit çift katmanı, zarın hem dayanıklı hem de esnek olmasını sağlar.\",\n      \"kaynak_alinti\": \"Zar, fosfolipit çift katmanından ve proteinlerden oluşur.\",\n      \"zorluk\": \"kolay\",\n      \"bilissel_duzey\": \"anlama\"\n    },\n    {\n      \"id\": 9,\n      \"soru\": \"Aşağıdakilerden hangisi hücre zarının yapısal bileşenlerinden biri değildir?\",\n      \"secenekler\": {\"A\":\"Kolesterol\",\"B\":\"Fosfolipit\",\"C\":\"Protein\",\"D\":\"Ribozom\"},\n      \"dogru_cevap\": \"D\",\n      \"aciklama\": \"Ribozomlar hücre içinde protein sentezi yapan organellerdir, zar bileşeni değildir.\",\n      \"kaynak_alinti\": \"Zar, fosfolipit çift katmanından ve proteinlerden oluşur.\",\n      \"zorluk\": \"kolay\",\n      \"bilissel_duzey\": \"hatırlama\"\n    },\n    {\n      \"id\": 10,\n      \"soru\": \"Bir hücrede, zar proteinlerinin bir kısmı dış ortamda sinyal alırken, diğer kısmı iç ortamda bir yanıt başlatır. Bu durum hangi kavramı açıklar?\",\n      \"secenekler\": {\"A\":\"Pasif difüzyon\",\"B\":\"Aktif taşıma\",\"C\":\"Reçeteli (receptor) protein fonksiyonu\",\"D\":\"Osmoz\"},\n      \"dogru_cevap\": \"C\",\n      \"aciklama\": \"Zar proteinleri reseptör görevi görerek dış sinyalleri algılar ve hücre içi yanıtı tetikler.\",\n      \"kaynak_alinti\": \"Zar, fosfolipit çift katmanından ve proteinlerden oluşur.\",\n      \"zorluk\": \"zor\",\n      \"bilissel_duzey\": \"analiz\"\n    }\n  ]\n}",
+      "model": "openai/gpt-oss-120b",
+      "input_token": 387,
+      "output_token": 2014,
+      "sure_sn": 8.67
+    }
+  ],
+  "toplam_token": 2401,
+  "toplam_sure": 8.67,
+  "hata": null
+}

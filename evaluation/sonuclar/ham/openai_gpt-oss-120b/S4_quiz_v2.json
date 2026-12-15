@@ -1,0 +1,102 @@
+{
+  "senaryo": "S4",
+  "gorev": "quiz",
+  "versiyon": "v2",
+  "model": "openai/gpt-oss-120b",
+  "cikti": "{\"uyari\":null,\"sorular\":[{\"id\":1,\"soru\":\"Enflasyonun tanımı aşağıdakilerden hangisidir?\",\"secenekler\":{\"A\":\"Bir ekonomide tek bir malın fiyatının artması\",\"B\":\"Bir ekonomide mal ve hizmet fiyatlarının genel düzeyinin sürekli olarak artması\",\"C\":\"Fiyatların genel düzeyinin sürekli düşmesi\",\"D\":\"Para arzının azalması\"},\"dogru_cevap\":\"B\",\"aciklama\":\"Enflasyon, fiyatların genel düzeyinin sürekli artmasıdır; tek bir malın fiyat artışı enflasyon değildir.\",\"kaynak_alinti\":\"Enflasyon, bir ekonomide mal ve hizmet fiyatlarının genel düzeyinin sürekli olarak artmasıdır.\",\"zorluk\":\"kolay\",\"bilissel_duzey\":\"hatırlama\"},{\"id\":2,\"soru\":\"Fiyatların genel düzeyinin sürekli düşmesi ne olarak adlandırılır?\",\"secenekler\":{\"A\":\"Enflasyon\",\"B\":\"Stagflasyon\",\"C\":\"Deflasyon\",\"D\":\"Dezenflasyon\"},\"dogru_cevap\":\"C\",\"aciklama\":\"Fiyatların genel düzeyinin sürekli düşmesi deflasyon olarak tanımlanır; dezenflasyon ise enflasyon hızının azalmasıdır.\",\"kaynak_alinti\":\"Fiyatlar genel düzeyinin sürekli düşmesine ise deflasyon denir; deflasyon, enflasyon hızının azalması anlamına gelen dezenflasyon ile karıştırılmamalıdır.\",\"zorluk\":\"kolay\",\"bilissel_duzey\":\"hatırlama\"},{\"id\":3,\"soru\":\"Aşağıdakilerden hangisi talep enflasyonunun bir nedeni değildir?\",\"secenekler\":{\"A\":\"Para arzındaki hızlı artış\",\"B\":\"Kamu harcamalarının artması\",\"C\":\"Enerji fiyatlarının yükselmesi\",\"D\":\"Toplam talebin toplam arzdan hızlı artması\"},\"dogru_cevap\":\"C\",\"aciklama\":\"Enerji fiyatlarının yükselmesi üretim maliyetlerini artırarak maliyet enflasyonuna yol açar, talep enflasyonu nedeni değildir.\",\"kaynak_alinti\":\"Talep enflasyonu, toplam talebin toplam arzdan hızlı artması sonucu oluşur; örneğin para arzındaki hızlı artış ya da kamu harcamalarının artması talep enflasyonuna yol açabilir. Maliyet enflasyonu ise üretim maliyetlerinin, örneğin enerji fiyatlarının...\",\"zorluk\":\"orta\",\"bilissel_duzey\":\"anlamaya\"},{\"id\":4,\"soru\":\"Enflasyon ortamında aşağıdakilerden hangisi genellikle kazançlıdır?\",\"secenekler\":{\"A\":\"Sabit gelirli çalışanlar\",\"B\":\"Emekliler\",\"C\":\"Borçlular\",\"D\":\"Alacaklılar\"},\"dogru_cevap\":\"C\",\"aciklama\":\"Enflasyon sırasında paranın değeri düşer; borç geri ödendiğinde gerçek değer azalır, bu da borçlulara avantaj sağlar.\",\"kaynak_alinti\":\"Borçlular kazançlı, alacaklılar zararlı çıkar; çünkü borç geri ödendiğinde paranın değeri düşmüştür.\",\"zorluk\":\"orta\",\"bilissel_duzey\":\"anlamaya\"},{\"id\":5,\"soru\":\"TCMB politika faizini artırdığında beklenen doğrudan etki aşağıdakilerden hangisidir?\",\"secenekler\":{\"A\":\"Kredi maliyetinin düşmesi ve talebin artması\",\"B\":\"Kredi maliyetinin artması ve talebin azalması\",\"C\":\"Para arzının artması\",\"D\":\"Enflasyonun hızla artması\"},\"dogru_cevap\":\"B\",\"aciklama\":\"Politika faizinin yükselmesi kredileri pahalılaştırır, harcamaları ve talebi azaltır; bu sıkı para politikası enflasyonu düşürmeyi amaçlar.\",\"kaynak_alinti\":\"Temel araç politika faizidir: faizin artırılması kredileri pahalılaştırır, harcamaları ve talebi azaltır, böylece enflasyonu düşürmeyi amaçlar.\",\"zorluk\":\"orta\",\"bilissel_duzey\":\"uygulama\"}]}",
+  "veri": {
+    "uyari": null,
+    "sorular": [
+      {
+        "id": 1,
+        "soru": "Enflasyonun tanımı aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Bir ekonomide tek bir malın fiyatının artması",
+          "B": "Bir ekonomide mal ve hizmet fiyatlarının genel düzeyinin sürekli olarak artması",
+          "C": "Fiyatların genel düzeyinin sürekli düşmesi",
+          "D": "Para arzının azalması"
+        },
+        "dogru_cevap": "B",
+        "aciklama": "Enflasyon, fiyatların genel düzeyinin sürekli artmasıdır; tek bir malın fiyat artışı enflasyon değildir.",
+        "kaynak_alinti": "Enflasyon, bir ekonomide mal ve hizmet fiyatlarının genel düzeyinin sürekli olarak artmasıdır.",
+        "zorluk": "kolay",
+        "bilissel_duzey": "hatırlama"
+      },
+      {
+        "id": 2,
+        "soru": "Fiyatların genel düzeyinin sürekli düşmesi ne olarak adlandırılır?",
+        "secenekler": {
+          "A": "Enflasyon",
+          "B": "Stagflasyon",
+          "C": "Deflasyon",
+          "D": "Dezenflasyon"
+        },
+        "dogru_cevap": "C",
+        "aciklama": "Fiyatların genel düzeyinin sürekli düşmesi deflasyon olarak tanımlanır; dezenflasyon ise enflasyon hızının azalmasıdır.",
+        "kaynak_alinti": "Fiyatlar genel düzeyinin sürekli düşmesine ise deflasyon denir; deflasyon, enflasyon hızının azalması anlamına gelen dezenflasyon ile karıştırılmamalıdır.",
+        "zorluk": "kolay",
+        "bilissel_duzey": "hatırlama"
+      },
+      {
+        "id": 3,
+        "soru": "Aşağıdakilerden hangisi talep enflasyonunun bir nedeni değildir?",
+        "secenekler": {
+          "A": "Para arzındaki hızlı artış",
+          "B": "Kamu harcamalarının artması",
+          "C": "Enerji fiyatlarının yükselmesi",
+          "D": "Toplam talebin toplam arzdan hızlı artması"
+        },
+        "dogru_cevap": "C",
+        "aciklama": "Enerji fiyatlarının yükselmesi üretim maliyetlerini artırarak maliyet enflasyonuna yol açar, talep enflasyonu nedeni değildir.",
+        "kaynak_alinti": "Talep enflasyonu, toplam talebin toplam arzdan hızlı artması sonucu oluşur; örneğin para arzındaki hızlı artış ya da kamu harcamalarının artması talep enflasyonuna yol açabilir. Maliyet enflasyonu ise üretim maliyetlerinin, örneğin enerji fiyatlarının...",
+        "zorluk": "orta",
+        "bilissel_duzey": "anlamaya"
+      },
+      {
+        "id": 4,
+        "soru": "Enflasyon ortamında aşağıdakilerden hangisi genellikle kazançlıdır?",
+        "secenekler": {
+          "A": "Sabit gelirli çalışanlar",
+          "B": "Emekliler",
+          "C": "Borçlular",
+          "D": "Alacaklılar"
+        },
+        "dogru_cevap": "C",
+        "aciklama": "Enflasyon sırasında paranın değeri düşer; borç geri ödendiğinde gerçek değer azalır, bu da borçlulara avantaj sağlar.",
+        "kaynak_alinti": "Borçlular kazançlı, alacaklılar zararlı çıkar; çünkü borç geri ödendiğinde paranın değeri düşmüştür.",
+        "zorluk": "orta",
+        "bilissel_duzey": "anlamaya"
+      },
+      {
+        "id": 5,
+        "soru": "TCMB politika faizini artırdığında beklenen doğrudan etki aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Kredi maliyetinin düşmesi ve talebin artması",
+          "B": "Kredi maliyetinin artması ve talebin azalması",
+          "C": "Para arzının artması",
+          "D": "Enflasyonun hızla artması"
+        },
+        "dogru_cevap": "B",
+        "aciklama": "Politika faizinin yükselmesi kredileri pahalılaştırır, harcamaları ve talebi azaltır; bu sıkı para politikası enflasyonu düşürmeyi amaçlar.",
+        "kaynak_alinti": "Temel araç politika faizidir: faizin artırılması kredileri pahalılaştırır, harcamaları ve talebi azaltır, böylece enflasyonu düşürmeyi amaçlar.",
+        "zorluk": "orta",
+        "bilissel_duzey": "uygulama"
+      }
+    ]
+  },
+  "adimlar": [
+    {
+      "adim": "quiz_v2",
+      "system": "Sen üniversite dersleri için sınav sorusu hazırlayan bir öğretim asistanısın.\nVerilen ders notlarından çoktan seçmeli sorular hazırla.\nHer sorunun 4 seçeneği (A, B, C, D) ve tek bir doğru cevabı olsun.\n\nYanıtını SADECE şu JSON formatında ver, başka metin ekleme:\n{\n  \"uyari\": null,\n  \"sorular\": [\n    {\n      \"id\": 1,\n      \"soru\": \"Soru metni\",\n      \"secenekler\": {\"A\": \"...\", \"B\": \"...\", \"C\": \"...\", \"D\": \"...\"},\n      \"dogru_cevap\": \"A\",\n      \"aciklama\": \"Doğru cevabın neden doğru olduğu\",\n      \"kaynak_alinti\": \"Notlardan ilgili cümle\",\n      \"zorluk\": \"kolay | orta | zor\",\n      \"bilissel_duzey\": \"hatırlama | anlama | uygulama | analiz\"\n    }\n  ]\n}",
+      "user": "Aşağıdaki ders notlarından 5 soru hazırla:\n\nMAKROEKONOMİ – Enflasyon Ders Notları\n\nEnflasyon, bir ekonomide mal ve hizmet fiyatlarının genel düzeyinin sürekli olarak artmasıdır. Tek bir malın fiyatının artması enflasyon değildir; fiyatlar genel düzeyinin sürekli artışı gerekir. Enflasyon, paranın satın alma gücünün azalması anlamına gelir. Türkiye'de enflasyon, TÜİK tarafından Tüketici Fiyat Endeksi (TÜFE) ile ölçülür. TÜFE, temsili bir hanehalkının satın aldığı mal ve hizmet sepetinin fiyatındaki değişimi izler.\n\nEnflasyon nedenlerine göre iki ana türe ayrılır. Talep enflasyonu, toplam talebin toplam arzdan hızlı artması sonucu oluşur; örneğin para arzındaki hızlı artış ya da kamu harcamalarının artması talep enflasyonuna yol açabilir. Maliyet enflasyonu ise üretim maliyetlerinin, örneğin enerji fiyatlarının, ücretlerin veya döviz kurunun artması sonucu oluşur. Ekonomide durgunluk ile yüksek enflasyonun aynı anda görülmesine stagflasyon denir. Fiyatlar genel düzeyinin sürekli düşmesine ise deflasyon denir; deflasyon, enflasyon hızının azalması anlamına gelen dezenflasyon ile karıştırılmamalıdır.\n\nEnflasyonun etkileri şunlardır: Sabit gelirliler (memurlar, emekliler) enflasyondan olumsuz etkilenir çünkü gelirleri fiyatlar kadar hızlı artmaz. Borçlular kazançlı, alacaklılar zararlı çıkar; çünkü borç geri ödendiğinde paranın değeri düşmüştür. Gelecekle ilgili belirsizlik arttığı için yatırımlar azalabilir.\n\nMerkez bankaları enflasyonla mücadelede para politikası araçlarını kullanır. Türkiye'de bu görev Türkiye Cumhuriyet Merkez Bankası'na (TCMB) aittir. Temel araç politika faizidir: faizin artırılması kredileri pahalılaştırır, harcamaları ve talebi azaltır, böylece enflasyonu düşürmeyi amaçlar. Buna sıkı para politikası denir. Açık piyasa işlemleri ve zorunlu karşılık oranları da diğer para politikası araçlarıdır. Hükümet ise kamu harcamalarını azaltma veya vergileri artırma gibi maliye politikası araçlarıyla enflasyonla mücadeleye katkı sağlar.\n\nReel faiz, nominal faiz oranından enflasyon oranının çıkarılmasıyla yaklaşık olarak hesaplanır. Örneğin nominal faiz %40, enflasyon %30 ise reel faiz yaklaşık %10'dur.\n",
+      "cikti": "{\"uyari\":null,\"sorular\":[{\"id\":1,\"soru\":\"Enflasyonun tanımı aşağıdakilerden hangisidir?\",\"secenekler\":{\"A\":\"Bir ekonomide tek bir malın fiyatının artması\",\"B\":\"Bir ekonomide mal ve hizmet fiyatlarının genel düzeyinin sürekli olarak artması\",\"C\":\"Fiyatların genel düzeyinin sürekli düşmesi\",\"D\":\"Para arzının azalması\"},\"dogru_cevap\":\"B\",\"aciklama\":\"Enflasyon, fiyatların genel düzeyinin sürekli artmasıdır; tek bir malın fiyat artışı enflasyon değildir.\",\"kaynak_alinti\":\"Enflasyon, bir ekonomide mal ve hizmet fiyatlarının genel düzeyinin sürekli olarak artmasıdır.\",\"zorluk\":\"kolay\",\"bilissel_duzey\":\"hatırlama\"},{\"id\":2,\"soru\":\"Fiyatların genel düzeyinin sürekli düşmesi ne olarak adlandırılır?\",\"secenekler\":{\"A\":\"Enflasyon\",\"B\":\"Stagflasyon\",\"C\":\"Deflasyon\",\"D\":\"Dezenflasyon\"},\"dogru_cevap\":\"C\",\"aciklama\":\"Fiyatların genel düzeyinin sürekli düşmesi deflasyon olarak tanımlanır; dezenflasyon ise enflasyon hızının azalmasıdır.\",\"kaynak_alinti\":\"Fiyatlar genel düzeyinin sürekli düşmesine ise deflasyon denir; deflasyon, enflasyon hızının azalması anlamına gelen dezenflasyon ile karıştırılmamalıdır.\",\"zorluk\":\"kolay\",\"bilissel_duzey\":\"hatırlama\"},{\"id\":3,\"soru\":\"Aşağıdakilerden hangisi talep enflasyonunun bir nedeni değildir?\",\"secenekler\":{\"A\":\"Para arzındaki hızlı artış\",\"B\":\"Kamu harcamalarının artması\",\"C\":\"Enerji fiyatlarının yükselmesi\",\"D\":\"Toplam talebin toplam arzdan hızlı artması\"},\"dogru_cevap\":\"C\",\"aciklama\":\"Enerji fiyatlarının yükselmesi üretim maliyetlerini artırarak maliyet enflasyonuna yol açar, talep enflasyonu nedeni değildir.\",\"kaynak_alinti\":\"Talep enflasyonu, toplam talebin toplam arzdan hızlı artması sonucu oluşur; örneğin para arzındaki hızlı artış ya da kamu harcamalarının artması talep enflasyonuna yol açabilir. Maliyet enflasyonu ise üretim maliyetlerinin, örneğin enerji fiyatlarının...\",\"zorluk\":\"orta\",\"bilissel_duzey\":\"anlamaya\"},{\"id\":4,\"soru\":\"Enflasyon ortamında aşağıdakilerden hangisi genellikle kazançlıdır?\",\"secenekler\":{\"A\":\"Sabit gelirli çalışanlar\",\"B\":\"Emekliler\",\"C\":\"Borçlular\",\"D\":\"Alacaklılar\"},\"dogru_cevap\":\"C\",\"aciklama\":\"Enflasyon sırasında paranın değeri düşer; borç geri ödendiğinde gerçek değer azalır, bu da borçlulara avantaj sağlar.\",\"kaynak_alinti\":\"Borçlular kazançlı, alacaklılar zararlı çıkar; çünkü borç geri ödendiğinde paranın değeri düşmüştür.\",\"zorluk\":\"orta\",\"bilissel_duzey\":\"anlamaya\"},{\"id\":5,\"soru\":\"TCMB politika faizini artırdığında beklenen doğrudan etki aşağıdakilerden hangisidir?\",\"secenekler\":{\"A\":\"Kredi maliyetinin düşmesi ve talebin artması\",\"B\":\"Kredi maliyetinin artması ve talebin azalması\",\"C\":\"Para arzının artması\",\"D\":\"Enflasyonun hızla artması\"},\"dogru_cevap\":\"B\",\"aciklama\":\"Politika faizinin yükselmesi kredileri pahalılaştırır, harcamaları ve talebi azaltır; bu sıkı para politikası enflasyonu düşürmeyi amaçlar.\",\"kaynak_alinti\":\"Temel araç politika faizidir: faizin artırılması kredileri pahalılaştırır, harcamaları ve talebi azaltır, böylece enflasyonu düşürmeyi amaçlar.\",\"zorluk\":\"orta\",\"bilissel_duzey\":\"uygulama\"}]}",
+      "model": "openai/gpt-oss-120b",
+      "input_token": 911,
+      "output_token": 2053,
+      "sure_sn": 3.23
+    }
+  ],
+  "toplam_token": 2964,
+  "toplam_sure": 3.23,
+  "hata": null
+}

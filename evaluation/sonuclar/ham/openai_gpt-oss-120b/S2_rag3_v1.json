@@ -1,0 +1,23 @@
+{
+  "senaryo": "S2",
+  "gorev": "rag",
+  "versiyon": "v1",
+  "model": "openai/gpt-oss-120b",
+  "cikti": "IPv6 adresi **128 bit** uzunluğundadır. Bu, 8 adet 16‑bitlik (her biri 4 heksadesimal rakam) bloktan oluşur ve genellikle `xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx` biçiminde gösterilir.",
+  "veri": null,
+  "adimlar": [
+    {
+      "adim": "rag_cevap_v1",
+      "system": "Sen yardımcı bir asistansın.",
+      "user": "IPv6 adresi kaç bittir?",
+      "cikti": "IPv6 adresi **128 bit** uzunluğundadır. Bu, 8 adet 16‑bitlik (her biri 4 heksadesimal rakam) bloktan oluşur ve genellikle `xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx:xxxx` biçiminde gösterilir.",
+      "model": "openai/gpt-oss-120b",
+      "input_token": 89,
+      "output_token": 133,
+      "sure_sn": 0.65
+    }
+  ],
+  "toplam_token": 222,
+  "toplam_sure": 0.65,
+  "hata": null
+}

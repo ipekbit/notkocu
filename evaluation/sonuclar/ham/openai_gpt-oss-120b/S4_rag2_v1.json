@@ -1,0 +1,23 @@
+{
+  "senaryo": "S4",
+  "gorev": "rag",
+  "versiyon": "v1",
+  "model": "openai/gpt-oss-120b",
+  "cikti": "Nominal faiz %40 ve enflasyon %30 olduğunda reel faiz, Fisher denklemi ile yaklaşık olarak şöyle bulunur:\n\n\\[\n\\text{Reel faiz} \\approx \\frac{1 + \\text{Nominal faiz}}{1 + \\text{Enflasyon}} - 1\n= \\frac{1 + 0.40}{1 + 0.30} - 1\n= \\frac{1.40}{1.30} - 1\n\\approx 0.0769 \\; (\\text{yani } %7.7)\n\\]\n\nPratikte çoğu zaman “nominal faiz – enflasyon” yaklaşımı kullanılır ve bu da:\n\n\\[\n40\\% - 30\\% = 10\\%\n\\]\n\nşeklinde bir tahmin verir.\n\n**Sonuç:** Yaklaşık olarak reel faiz %10 civarında (daha kesin hesapla %7‑8 arasında) olur.",
+  "veri": null,
+  "adimlar": [
+    {
+      "adim": "rag_cevap_v1",
+      "system": "Sen yardımcı bir asistansın.",
+      "user": "Nominal faiz %40 ve enflasyon %30 ise reel faiz yaklaşık kaçtır?",
+      "cikti": "Nominal faiz %40 ve enflasyon %30 olduğunda reel faiz, Fisher denklemi ile yaklaşık olarak şöyle bulunur:\n\n\\[\n\\text{Reel faiz} \\approx \\frac{1 + \\text{Nominal faiz}}{1 + \\text{Enflasyon}} - 1\n= \\frac{1 + 0.40}{1 + 0.30} - 1\n= \\frac{1.40}{1.30} - 1\n\\approx 0.0769 \\; (\\text{yani } %7.7)\n\\]\n\nPratikte çoğu zaman “nominal faiz – enflasyon” yaklaşımı kullanılır ve bu da:\n\n\\[\n40\\% - 30\\% = 10\\%\n\\]\n\nşeklinde bir tahmin verir.\n\n**Sonuç:** Yaklaşık olarak reel faiz %10 civarında (daha kesin hesapla %7‑8 arasında) olur.",
+      "model": "openai/gpt-oss-120b",
+      "input_token": 99,
+      "output_token": 339,
+      "sure_sn": 1.07
+    }
+  ],
+  "toplam_token": 438,
+  "toplam_sure": 1.07,
+  "hata": null
+}

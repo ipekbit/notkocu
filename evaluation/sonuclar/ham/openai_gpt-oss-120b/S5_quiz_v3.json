@@ -1,0 +1,12 @@
+{
+  "senaryo": "S5",
+  "gorev": "quiz",
+  "versiyon": "v3",
+  "model": "openai/gpt-oss-120b",
+  "cikti": "",
+  "veri": null,
+  "adimlar": [],
+  "toplam_token": 0,
+  "toplam_sure": 0,
+  "hata": "BadRequestError: Error code: 400 - {'error': {'message': \"Generated JSON does not match the expected schema. Please adjust your prompt. See 'failed_generation' for more details. Error: jsonschema: '/sorular/2/bilissel_duzey' does not validate with /properties/sorular/items/properties/bilissel_duzey/enum: value must be one of 'hatırlama', 'anlama', 'uygulama', 'analiz'\", 'type': 'invalid_request_error', 'code': 'json_validate_failed', 'failed_generation': '{\"uyari\":\"Notlarda yeterli bilgi bulunmadığı için 10 soru üretilemedi.\",\"sorular\":[{\"id\":1,\"soru\":\"Hücre zarı hangi iki temel görevi yerine getirir?\",\"secenekler\":{\"A\":\"Hücreyi çevreler ve madde giriş çıkışını kontrol eder\",\"B\":\"Hücre içinde enerji üretir ve DNA depolar\",\"C\":\"Hücreyi destekler ve hormon üretir\",\"D\":\"Hücreyi izole eder ve suyu tutar\"},\"dogru_cevap\":\"A\",\"aciklama\":\"Notta hücre zarının hücreyi çevrelediği ve madde giriş çıkışını kontrol ettiği belirtilmiştir; diğer seçenekler notta yer almaz.\",\"kaynak_alinti\":\"Hücre zarı, hücreyi çevreleyen ve madde giriş çıkışını kontrol eden yapıdır.\",\"zorluk\":\"kolay\",\"bilissel_duzey\":\"hatırlama\"},{\"id\":2,\"soru\":\"Hücre zarının geçirgenlik özelliği nasıldır?\",\"secenekler\":{\"A\":\"Seçici geçirgendir\",\"B\":\"Tamamen geçirgendir\",\"C\":\"Geçirgen değildir\",\"D\":\"Sadece su geçişine izin verir\"},\"dogru_cevap\":\"A\",\"aciklama\":\"Notta hücre zarının seçici geçirgen olduğu ifade edilmiştir; diğer ifadeler notta bulunmaz.\",\"kaynak_alinti\":\"Hücre zarı seçici geçirgendir.\",\"zorluk\":\"kolay\",\"bilissel_duzey\":\"hatırlama\"},{\"id\":3,\"soru\":\"Hücre zarının yapısal bileşenleri aşağıdakilerden hangisidir?\",\"secenekler\":{\"A\":\"Fosfolipit çift katmanı ve proteinler\",\"B\":\"Karbonhidratlar ve nükleik asitler\",\"C\":\"Tek katmanlı lipid ve glikoz\",\"D\":\"Sadece proteinler\"},\"dogru_cevap\":\"A\",\"aciklama\":\"Notta zarın fosfolipit çift katmanından ve proteinlerden oluştuğu belirtilmiştir; diğer seçenekler notta yer almaz.\",\"kaynak_alinti\":\"Zar, fosfolipit çift katmanından ve proteinlerden oluşur.\",\"zorluk\":\"orta\",\"bilissel_duzey\":\"anlam\"}]}'}}"
+}

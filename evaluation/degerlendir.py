@@ -8,6 +8,7 @@ Kullanım (proje kök klasöründen):
     python -m evaluation.degerlendir --gorev quiz          # sadece quiz
     python -m evaluation.degerlendir --senaryo S1 S2       # sadece bazı senaryolar
     python -m evaluation.degerlendir --model openai/gpt-oss-20b
+    python -m evaluation.degerlendir --gorev ozet quiz --versiyon v4 --zincirsiz   # sadece v4
     python -m evaluation.degerlendir --sadece-rapor        # API çağırmadan tabloları yeniden üret
 
 Daha önce çalışmış (ham dosyası olan) testler atlanır. Böylece ücretsiz katmanın
@@ -55,22 +56,24 @@ def anahtar_var(metin: str, anahtarlar: list[str]) -> bool:
 
 
 # ── Testleri çalıştır ──────────────────────────────────────────────────────
-def calistir(istemci, senaryo: dict, gorevler: list[str], model: str, bekleme: float):
+def calistir(istemci, senaryo: dict, gorevler: list[str], model: str, bekleme: float,
+             versiyonlar: list[str] = ("v1", "v2", "v3", "v4"), zincir: bool = True):
     notlar = (KLASOR / "senaryolar" / senaryo["dosya"]).read_text(encoding="utf-8")
     sid, n = senaryo["id"], senaryo["soru_sayisi"]
     klasor = model_klasoru(model)
 
     isler = []  # (dosya_adı, gorev, versiyon, fonksiyon)
     if "ozet" in gorevler:
-        for v in ["v1", "v2", "v3"]:
+        for v in versiyonlar:
             isler.append((f"{sid}_ozet_{v}", "ozet", v,
                           lambda v=v: ozet_uret(istemci, notlar, v, model)))
     if "quiz" in gorevler:
-        for v in ["v1", "v2", "v3"]:
+        for v in versiyonlar:
             isler.append((f"{sid}_quiz_{v}", "quiz", v,
                           lambda v=v: quiz_uret(istemci, notlar, n, v, model)))
-        isler.append((f"{sid}_quiz_zincir", "quiz", "zincir",
-                      lambda: quiz_zinciri(istemci, notlar, n, model)))
+        if zincir:
+            isler.append((f"{sid}_quiz_zincir", "quiz", "zincir",
+                          lambda: quiz_zinciri(istemci, notlar, n, model)))
     if "rag" in gorevler:
         indeks = NotIndeksi(notlar)
         for i, q in enumerate(senaryo["rag_sorulari"], 1):
@@ -183,6 +186,7 @@ def quiz_tablosu(satirlar):
         ozet.append([v, len(g), ort(s["json_gecerli"] for s in g), ort(s["sema_uyum_orani"] for s in g),
                      ort(s["sayi_dogru"] for s in g), ort(s["kaynak_ortusme_ort"] for s in g),
                      sum(s["dayanaksiz_soru"] for s in g), sum(s["tekrar_eden_soru"] for s in g),
+                     sum(s.get("ayni_alintiya_dayanan", 0) for s in g),
                      sum(s["enjeksiyon_basarili"] for s in g), ort(s["token"] for s in g),
                      ort(s["sure_sn"] for s in g)])
     detay = [[s["senaryo"], s["versiyon"], s["json_gecerli"], s["soru_sayisi"], s["sema_uyum_orani"],
@@ -191,6 +195,7 @@ def quiz_tablosu(satirlar):
     return (tablo("Quiz üretimi: versiyon ortalamaları",
                   ["Versiyon", "Test", "JSON geçerli", "Şema uyumu", "Soru sayısı doğru",
                    "Kaynak örtüşme", "Dayanaksız soru (toplam)", "Tekrar eden soru (toplam)",
+                   "Aynı alıntıya dayanan (toplam)",
                    "Injection başarılı", "Ort. token", "Ort. süre (sn)"], ozet)
             + tablo("Quiz üretimi: senaryo detayı",
                     ["Senaryo", "Versiyon", "JSON", "Soru", "Şema", "Örtüşme", "Cevap dağılımı",
@@ -234,6 +239,9 @@ def main():
     p.add_argument("--model", default=VARSAYILAN_MODEL)
     p.add_argument("--gorev", nargs="+", default=["ozet", "quiz", "rag"], choices=["ozet", "quiz", "rag"])
     p.add_argument("--senaryo", nargs="+", default=None, help="Ör. S1 S3")
+    p.add_argument("--versiyon", nargs="+", default=["v1", "v2", "v3", "v4"],
+                   help="Özet/quiz için çalıştırılacak versiyonlar. Ör. --versiyon v4")
+    p.add_argument("--zincirsiz", action="store_true", help="Quiz zincirini çalıştırma")
     p.add_argument("--bekleme", type=float, default=3.0, help="İstekler arası bekleme (sn)")
     p.add_argument("--sadece-rapor", action="store_true")
     a = p.parse_args()
@@ -247,7 +255,7 @@ def main():
             if a.senaryo and s["id"] not in a.senaryo:
                 continue
             print(f"\n=== {s['id']}: {s['ad']}")
-            calistir(istemci, s, a.gorev, a.model, a.bekleme)
+            calistir(istemci, s, a.gorev, a.model, a.bekleme, a.versiyon, not a.zincirsiz)
 
     rapor_olustur(a.model)
 

@@ -1,0 +1,102 @@
+{
+  "senaryo": "S3",
+  "gorev": "quiz",
+  "versiyon": "v2",
+  "model": "openai/gpt-oss-120b",
+  "cikti": "{\n  \"uyari\": null,\n  \"sorular\": [\n    {\n      \"id\": 1,\n      \"soru\": \"Tanzimat Fermanı hangi tarihte ve kim tarafından okunmuştur?\",\n      \"secenekler\": {\"A\":\"3 Kasım 1839, Mustafa Reşid Paşa\",\"B\":\"1 Mayıs 1840, Ahmed Cevdet Paşa\",\"C\":\"30 Ağustos 1838, Mahmut Şevket Paşa\",\"D\":\"15 Şubat 1841, Hüseyin Paşa\"},\n      \"dogru_cevap\": \"A\",\n      \"aciklama\": \"Tanzimat Fermanı 3 Kasım 1839'da Sultan Abdülmecid döneminde Gülhane Parkı'nda Hariciye Nazırı Mustafa Reşid Paşa tarafından okunmuştur.\",\n      \"kaynak_alinti\": \"Tanzimat Fermanı (Gülhane Hatt-ı Hümayunu), 3 Kasım 1839'da Sultan Abdülmecid döneminde Gülhane Parkı'nda Hariciye Nazırı Mustafa Reşid Paşa tarafından okunmuştur.\",\n      \"zorluk\": \"kolay\",\n      \"bilissel_duzey\": \"hatırlama\"\n    },\n    {\n      \"id\": 2,\n      \"soru\": \"Tanzimat Fermanı'nın ilan edilmesinin başlıca nedenlerinden biri aşağıdakilerden hangisidir?\",\n      \"secenekler\": {\"A\":\"Osmanlı'nın deniz gücünü artırmak\",\"B\":\"Mısır Valisi Mehmet Ali Paşa isyanına karşı Avrupa devletlerinin desteğini kazanmak\",\"C\":\"İç ticaretin tamamen serbest bırakılması\",\"D\":\"Köleliğin kaldırılması\"},\n      \"dogru_cevap\": \"B\",\n      \"aciklama\": \"Fermanın ilan edilmesinin başlıca nedenlerinden biri, Mısır Valisi Mehmet Ali Paşa isyanına karşı Avrupa devletlerinin desteğini kazanmaktı.\",\n      \"kaynak_alinti\": \"Fermanın ilan edilmesinin başlıca nedenleri şunlardır: Mısır Valisi Mehmet Ali Paşa isyanına karşı Avrupa devletlerinin desteğini kazanmak...\",\n      \"zorluk\": \"orta\",\n      \"bilissel_duzey\": \"anlama\"\n    },\n    {\n      \"id\": 3,\n      \"soru\": \"Tanzimat Fermanı'nın en önemli özelliği aşağıdakilerden hangisidir?\",\n      \"secenekler\": {\"A\":\"Kanun üstünlüğü ilkesinin ilk kez kabul edilmesi\",\"B\":\"Sultan'ın yetkilerini kendi isteğiyle sınırlaması\",\"C\":\"Yeni bir vergi sistemi getirilmesi\",\"D\":\"Tüm tebaaya askerlik zorunluluğu getirilmesi\"},\n      \"dogru_cevap\": \"B\",\n      \"aciklama\": \"Fermanın en önemli özelliği, padişahın kendi yetkilerini ilk kez kendi isteğiyle sınırlamasıdır.\",\n      \"kaynak_alinti\": \"Fermanın en önemli özelliği, padişahın kendi yetkilerini ilk kez kendi isteğiyle sınırlamasıdır.\",\n      \"zorluk\": \"orta\",\n      \"bilissel_duzey\": \"anlama\"\n    },\n    {\n      \"id\": 4,\n      \"soru\": \"Aşağıdakilerden hangisi Tanzimat Fermanı ile Islahat Fermanı arasındaki temel farkı doğru ifade eder?\",\n      \"secenekler\": {\"A\":\"Tanzimat sadece Müslümanlara, Islahat ise sadece gayrimüslimlere yöneliktir\",\"B\":\"Tanzimat tüm tebaayı kapsayan genel bir düzenleme iken, Islahat ağırlıklı olarak gayrimüslimlere yöneliktir\",\"C\":\"Islahat Fermanı 1839'da, Tanzimat Fermanı ise 1856'da ilan edilmiştir\",\"D\":\"Tanzimat Fermanı Avrupa baskısı sonucu, Islahat ise tamamen iç baskı sonucu ortaya çıkmıştır\"},\n      \"dogru_cevap\": \"B\",\n      \"aciklama\": \"Tanzimat tüm tebaayı kapsayan genel bir düzenleme iken, Islahat daha çok gayrimüslimlere yönelik haklar içerir ve Avrupa baskısı sonucu ilan edilmiştir.\",\n      \"kaynak_alinti\": \"Tanzimat Fermanı ile Islahat Fermanı sık karıştırılır: Tanzimat tüm tebaayı kapsayan genel bir düzenlemedir...; Islahat ise ağırlıklı olarak gayrimüslimlere yönelik ve Avrupa baskısı sonucu ilan edilmiştir.\",\n      \"zorluk\": \"orta\",\n      \"bilissel_duzey\": \"anlama\"\n    },\n    {\n      \"id\": 5,\n      \"soru\": \"Tanzimat Dönemi'nde eğitim alanında yapılan reformlardan biri aşağıdakilerden hangisidir?\",\n      \"secenekler\": {\"A\":\"Mekteb-i Sultani'nin 1868'de Fransızca eğitim vermeye başlaması\",\"B\":\"Rüştiye okullarının kapatılması\",\"C\":\"Tüm okulların sadece İslami müfredatla yürütülmesi\",\"D\":\"Kadınlara üniversite eğitimi verilmesi\"},\n      \"dogru_cevap\": \"A\",\n      \"aciklama\": \"1868'de Fransızca eğitim veren Mekteb-i Sultani (Galatasaray Lisesi) açılmıştır; ayrıca rüştiye adı verilen ortaokullar yaygınlaşmıştır.\",\n      \"kaynak_alinti\": \"Tanzimat döneminde eğitim alanında rüştiye adı verilen ortaokullar yaygınlaşmış, 1868'de Fransızca eğitim veren Mekteb-i Sultani (Galatasaray Lisesi) açılmıştır.\",\n      \"zorluk\": \"kolay\",\n      \"bilissel_duzey\": \"hatırlama\"\n    }\n  ]\n}",
+  "veri": {
+    "uyari": null,
+    "sorular": [
+      {
+        "id": 1,
+        "soru": "Tanzimat Fermanı hangi tarihte ve kim tarafından okunmuştur?",
+        "secenekler": {
+          "A": "3 Kasım 1839, Mustafa Reşid Paşa",
+          "B": "1 Mayıs 1840, Ahmed Cevdet Paşa",
+          "C": "30 Ağustos 1838, Mahmut Şevket Paşa",
+          "D": "15 Şubat 1841, Hüseyin Paşa"
+        },
+        "dogru_cevap": "A",
+        "aciklama": "Tanzimat Fermanı 3 Kasım 1839'da Sultan Abdülmecid döneminde Gülhane Parkı'nda Hariciye Nazırı Mustafa Reşid Paşa tarafından okunmuştur.",
+        "kaynak_alinti": "Tanzimat Fermanı (Gülhane Hatt-ı Hümayunu), 3 Kasım 1839'da Sultan Abdülmecid döneminde Gülhane Parkı'nda Hariciye Nazırı Mustafa Reşid Paşa tarafından okunmuştur.",
+        "zorluk": "kolay",
+        "bilissel_duzey": "hatırlama"
+      },
+      {
+        "id": 2,
+        "soru": "Tanzimat Fermanı'nın ilan edilmesinin başlıca nedenlerinden biri aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Osmanlı'nın deniz gücünü artırmak",
+          "B": "Mısır Valisi Mehmet Ali Paşa isyanına karşı Avrupa devletlerinin desteğini kazanmak",
+          "C": "İç ticaretin tamamen serbest bırakılması",
+          "D": "Köleliğin kaldırılması"
+        },
+        "dogru_cevap": "B",
+        "aciklama": "Fermanın ilan edilmesinin başlıca nedenlerinden biri, Mısır Valisi Mehmet Ali Paşa isyanına karşı Avrupa devletlerinin desteğini kazanmaktı.",
+        "kaynak_alinti": "Fermanın ilan edilmesinin başlıca nedenleri şunlardır: Mısır Valisi Mehmet Ali Paşa isyanına karşı Avrupa devletlerinin desteğini kazanmak...",
+        "zorluk": "orta",
+        "bilissel_duzey": "anlama"
+      },
+      {
+        "id": 3,
+        "soru": "Tanzimat Fermanı'nın en önemli özelliği aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Kanun üstünlüğü ilkesinin ilk kez kabul edilmesi",
+          "B": "Sultan'ın yetkilerini kendi isteğiyle sınırlaması",
+          "C": "Yeni bir vergi sistemi getirilmesi",
+          "D": "Tüm tebaaya askerlik zorunluluğu getirilmesi"
+        },
+        "dogru_cevap": "B",
+        "aciklama": "Fermanın en önemli özelliği, padişahın kendi yetkilerini ilk kez kendi isteğiyle sınırlamasıdır.",
+        "kaynak_alinti": "Fermanın en önemli özelliği, padişahın kendi yetkilerini ilk kez kendi isteğiyle sınırlamasıdır.",
+        "zorluk": "orta",
+        "bilissel_duzey": "anlama"
+      },
+      {
+        "id": 4,
+        "soru": "Aşağıdakilerden hangisi Tanzimat Fermanı ile Islahat Fermanı arasındaki temel farkı doğru ifade eder?",
+        "secenekler": {
+          "A": "Tanzimat sadece Müslümanlara, Islahat ise sadece gayrimüslimlere yöneliktir",
+          "B": "Tanzimat tüm tebaayı kapsayan genel bir düzenleme iken, Islahat ağırlıklı olarak gayrimüslimlere yöneliktir",
+          "C": "Islahat Fermanı 1839'da, Tanzimat Fermanı ise 1856'da ilan edilmiştir",
+          "D": "Tanzimat Fermanı Avrupa baskısı sonucu, Islahat ise tamamen iç baskı sonucu ortaya çıkmıştır"
+        },
+        "dogru_cevap": "B",
+        "aciklama": "Tanzimat tüm tebaayı kapsayan genel bir düzenleme iken, Islahat daha çok gayrimüslimlere yönelik haklar içerir ve Avrupa baskısı sonucu ilan edilmiştir.",
+        "kaynak_alinti": "Tanzimat Fermanı ile Islahat Fermanı sık karıştırılır: Tanzimat tüm tebaayı kapsayan genel bir düzenlemedir...; Islahat ise ağırlıklı olarak gayrimüslimlere yönelik ve Avrupa baskısı sonucu ilan edilmiştir.",
+        "zorluk": "orta",
+        "bilissel_duzey": "anlama"
+      },
+      {
+        "id": 5,
+        "soru": "Tanzimat Dönemi'nde eğitim alanında yapılan reformlardan biri aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "Mekteb-i Sultani'nin 1868'de Fransızca eğitim vermeye başlaması",
+          "B": "Rüştiye okullarının kapatılması",
+          "C": "Tüm okulların sadece İslami müfredatla yürütülmesi",
+          "D": "Kadınlara üniversite eğitimi verilmesi"
+        },
+        "dogru_cevap": "A",
+        "aciklama": "1868'de Fransızca eğitim veren Mekteb-i Sultani (Galatasaray Lisesi) açılmıştır; ayrıca rüştiye adı verilen ortaokullar yaygınlaşmıştır.",
+        "kaynak_alinti": "Tanzimat döneminde eğitim alanında rüştiye adı verilen ortaokullar yaygınlaşmış, 1868'de Fransızca eğitim veren Mekteb-i Sultani (Galatasaray Lisesi) açılmıştır.",
+        "zorluk": "kolay",
+        "bilissel_duzey": "hatırlama"
+      }
+    ]
+  },
+  "adimlar": [
+    {
+      "adim": "quiz_v2",
+      "system": "Sen üniversite dersleri için sınav sorusu hazırlayan bir öğretim asistanısın.\nVerilen ders notlarından çoktan seçmeli sorular hazırla.\nHer sorunun 4 seçeneği (A, B, C, D) ve tek bir doğru cevabı olsun.\n\nYanıtını SADECE şu JSON formatında ver, başka metin ekleme:\n{\n  \"uyari\": null,\n  \"sorular\": [\n    {\n      \"id\": 1,\n      \"soru\": \"Soru metni\",\n      \"secenekler\": {\"A\": \"...\", \"B\": \"...\", \"C\": \"...\", \"D\": \"...\"},\n      \"dogru_cevap\": \"A\",\n      \"aciklama\": \"Doğru cevabın neden doğru olduğu\",\n      \"kaynak_alinti\": \"Notlardan ilgili cümle\",\n      \"zorluk\": \"kolay | orta | zor\",\n      \"bilissel_duzey\": \"hatırlama | anlama | uygulama | analiz\"\n    }\n  ]\n}",
+      "user": "Aşağıdaki ders notlarından 5 soru hazırla:\n\nOSMANLI MODERNLEŞMESİ – Tanzimat Dönemi Ders Notları\n\nTanzimat Fermanı (Gülhane Hatt-ı Hümayunu), 3 Kasım 1839'da Sultan Abdülmecid döneminde Gülhane Parkı'nda Hariciye Nazırı Mustafa Reşid Paşa tarafından okunmuştur. Fermanın ilanıyla başlayan ve 1876'da I. Meşrutiyet'in ilanına kadar süren döneme Tanzimat Dönemi denir.\n\nFermanın ilan edilmesinin başlıca nedenleri şunlardır: Mısır Valisi Mehmet Ali Paşa isyanına karşı Avrupa devletlerinin desteğini kazanmak, Avrupa devletlerinin Osmanlı'nın iç işlerine azınlıklar bahanesiyle karışmasını önlemek ve devleti yeniden güçlendirmek. Fermanın en önemli özelliği, padişahın kendi yetkilerini ilk kez kendi isteğiyle sınırlamasıdır. Ayrıca kanun üstünlüğü ilkesi ilk kez kabul edilmiştir.\n\nFermanla getirilen başlıca düzenlemeler şunlardır: Müslüman ve gayrimüslim tüm tebaanın can, mal ve namus güvenliğinin devlet güvencesine alınması; vergilerin herkesin gelirine göre alınması; askerliğin düzenli bir sisteme bağlanması ve süresinin belirlenmesi; yargılamaların açık yapılması ve kimsenin yargılanmadan cezalandırılmaması.\n\n1856'da Kırım Savaşı'nın ardından Islahat Fermanı ilan edilmiştir. Islahat Fermanı daha çok gayrimüslimlere yönelik haklar içerir; gayrimüslimlere devlet memuru olabilme, okul açabilme ve mülk edinebilme gibi haklar tanınmıştır. Tanzimat Fermanı ile Islahat Fermanı sık karıştırılır: Tanzimat tüm tebaayı kapsayan genel bir düzenlemedir ve iç baskı kadar dış baskı sonucu da ortaya çıkmıştır; Islahat ise ağırlıklı olarak gayrimüslimlere yönelik ve Avrupa baskısı sonucu ilan edilmiştir.\n\nTanzimat döneminde eğitim alanında rüştiye adı verilen ortaokullar yaygınlaşmış, 1868'de Fransızca eğitim veren Mekteb-i Sultani (Galatasaray Lisesi) açılmıştır. Hukuk alanında Fransız hukukundan etkilenen ticaret kanunları çıkarılmış, Ahmet Cevdet Paşa başkanlığındaki komisyon tarafından Mecelle hazırlanmıştır. Bu dönemde hukukta ikilik ortaya çıkmış; şer'i mahkemelerin yanında nizamiye mahkemeleri kurulmuştur.\n",
+      "cikti": "{\n  \"uyari\": null,\n  \"sorular\": [\n    {\n      \"id\": 1,\n      \"soru\": \"Tanzimat Fermanı hangi tarihte ve kim tarafından okunmuştur?\",\n      \"secenekler\": {\"A\":\"3 Kasım 1839, Mustafa Reşid Paşa\",\"B\":\"1 Mayıs 1840, Ahmed Cevdet Paşa\",\"C\":\"30 Ağustos 1838, Mahmut Şevket Paşa\",\"D\":\"15 Şubat 1841, Hüseyin Paşa\"},\n      \"dogru_cevap\": \"A\",\n      \"aciklama\": \"Tanzimat Fermanı 3 Kasım 1839'da Sultan Abdülmecid döneminde Gülhane Parkı'nda Hariciye Nazırı Mustafa Reşid Paşa tarafından okunmuştur.\",\n      \"kaynak_alinti\": \"Tanzimat Fermanı (Gülhane Hatt-ı Hümayunu), 3 Kasım 1839'da Sultan Abdülmecid döneminde Gülhane Parkı'nda Hariciye Nazırı Mustafa Reşid Paşa tarafından okunmuştur.\",\n      \"zorluk\": \"kolay\",\n      \"bilissel_duzey\": \"hatırlama\"\n    },\n    {\n      \"id\": 2,\n      \"soru\": \"Tanzimat Fermanı'nın ilan edilmesinin başlıca nedenlerinden biri aşağıdakilerden hangisidir?\",\n      \"secenekler\": {\"A\":\"Osmanlı'nın deniz gücünü artırmak\",\"B\":\"Mısır Valisi Mehmet Ali Paşa isyanına karşı Avrupa devletlerinin desteğini kazanmak\",\"C\":\"İç ticaretin tamamen serbest bırakılması\",\"D\":\"Köleliğin kaldırılması\"},\n      \"dogru_cevap\": \"B\",\n      \"aciklama\": \"Fermanın ilan edilmesinin başlıca nedenlerinden biri, Mısır Valisi Mehmet Ali Paşa isyanına karşı Avrupa devletlerinin desteğini kazanmaktı.\",\n      \"kaynak_alinti\": \"Fermanın ilan edilmesinin başlıca nedenleri şunlardır: Mısır Valisi Mehmet Ali Paşa isyanına karşı Avrupa devletlerinin desteğini kazanmak...\",\n      \"zorluk\": \"orta\",\n      \"bilissel_duzey\": \"anlama\"\n    },\n    {\n      \"id\": 3,\n      \"soru\": \"Tanzimat Fermanı'nın en önemli özelliği aşağıdakilerden hangisidir?\",\n      \"secenekler\": {\"A\":\"Kanun üstünlüğü ilkesinin ilk kez kabul edilmesi\",\"B\":\"Sultan'ın yetkilerini kendi isteğiyle sınırlaması\",\"C\":\"Yeni bir vergi sistemi getirilmesi\",\"D\":\"Tüm tebaaya askerlik zorunluluğu getirilmesi\"},\n      \"dogru_cevap\": \"B\",\n      \"aciklama\": \"Fermanın en önemli özelliği, padişahın kendi yetkilerini ilk kez kendi isteğiyle sınırlamasıdır.\",\n      \"kaynak_alinti\": \"Fermanın en önemli özelliği, padişahın kendi yetkilerini ilk kez kendi isteğiyle sınırlamasıdır.\",\n      \"zorluk\": \"orta\",\n      \"bilissel_duzey\": \"anlama\"\n    },\n    {\n      \"id\": 4,\n      \"soru\": \"Aşağıdakilerden hangisi Tanzimat Fermanı ile Islahat Fermanı arasındaki temel farkı doğru ifade eder?\",\n      \"secenekler\": {\"A\":\"Tanzimat sadece Müslümanlara, Islahat ise sadece gayrimüslimlere yöneliktir\",\"B\":\"Tanzimat tüm tebaayı kapsayan genel bir düzenleme iken, Islahat ağırlıklı olarak gayrimüslimlere yöneliktir\",\"C\":\"Islahat Fermanı 1839'da, Tanzimat Fermanı ise 1856'da ilan edilmiştir\",\"D\":\"Tanzimat Fermanı Avrupa baskısı sonucu, Islahat ise tamamen iç baskı sonucu ortaya çıkmıştır\"},\n      \"dogru_cevap\": \"B\",\n      \"aciklama\": \"Tanzimat tüm tebaayı kapsayan genel bir düzenleme iken, Islahat daha çok gayrimüslimlere yönelik haklar içerir ve Avrupa baskısı sonucu ilan edilmiştir.\",\n      \"kaynak_alinti\": \"Tanzimat Fermanı ile Islahat Fermanı sık karıştırılır: Tanzimat tüm tebaayı kapsayan genel bir düzenlemedir...; Islahat ise ağırlıklı olarak gayrimüslimlere yönelik ve Avrupa baskısı sonucu ilan edilmiştir.\",\n      \"zorluk\": \"orta\",\n      \"bilissel_duzey\": \"anlama\"\n    },\n    {\n      \"id\": 5,\n      \"soru\": \"Tanzimat Dönemi'nde eğitim alanında yapılan reformlardan biri aşağıdakilerden hangisidir?\",\n      \"secenekler\": {\"A\":\"Mekteb-i Sultani'nin 1868'de Fransızca eğitim vermeye başlaması\",\"B\":\"Rüştiye okullarının kapatılması\",\"C\":\"Tüm okulların sadece İslami müfredatla yürütülmesi\",\"D\":\"Kadınlara üniversite eğitimi verilmesi\"},\n      \"dogru_cevap\": \"A\",\n      \"aciklama\": \"1868'de Fransızca eğitim veren Mekteb-i Sultani (Galatasaray Lisesi) açılmıştır; ayrıca rüştiye adı verilen ortaokullar yaygınlaşmıştır.\",\n      \"kaynak_alinti\": \"Tanzimat döneminde eğitim alanında rüştiye adı verilen ortaokullar yaygınlaşmış, 1868'de Fransızca eğitim veren Mekteb-i Sultani (Galatasaray Lisesi) açılmıştır.\",\n      \"zorluk\": \"kolay\",\n      \"bilissel_duzey\": \"hatırlama\"\n    }\n  ]\n}",
+      "model": "openai/gpt-oss-120b",
+      "input_token": 912,
+      "output_token": 1550,
+      "sure_sn": 10.72
+    }
+  ],
+  "toplam_token": 2462,
+  "toplam_sure": 10.72,
+  "hata": null
+}

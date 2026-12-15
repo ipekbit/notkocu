@@ -1,0 +1,102 @@
+{
+  "senaryo": "S1",
+  "gorev": "quiz",
+  "versiyon": "v2",
+  "model": "openai/gpt-oss-120b",
+  "cikti": "{\n  \"uyari\": null,\n  \"sorular\": [\n    {\n      \"id\": 1,\n      \"soru\": \"Fotosentezin genel denklemi aşağıdakilerden hangisidir?\",\n      \"secenekler\": {\"A\":\"6CO2 + 6H2O + ışık enerjisi → C6H12O6 + 6O2\",\"B\":\"6CO2 + 6O2 + ışık enerjisi → C6H12O6 + 6H2O\",\"C\":\"C6H12O6 + 6O2 → 6CO2 + 6H2O + ışık enerjisi\",\"D\":\"6CO2 + C6H12O6 + ışık enerjisi → 6H2O + 6O2\"},\n      \"dogru_cevap\": \"A\",\n      \"aciklama\": \"Fotosentezde karbondioksit ve su, ışık enerjisi yardımıyla glikoz ve oksijen üretir; verilen denklem bu süreci doğru gösterir.\",\n      \"kaynak_alinti\": \"Genel denklemi şöyledir: 6CO2 + 6H2O + ışık enerjisi → C6H12O6 + 6O2.\",\n      \"zorluk\": \"kolay\",\n      \"bilissel_duzey\": \"hatırlama\"\n    },\n    {\n      \"id\": 2,\n      \"soru\": \"Fotosentezin gerçekleştiği organel hangisidir?\",\n      \"secenekler\": {\"A\":\"Mitokondri\",\"B\":\"Kloroplast\",\"C\":\"Ribozom\",\"D\":\"Lizozom\"},\n      \"dogru_cevap\": \"B\",\n      \"aciklama\": \"Fotosentez, bitki hücrelerinde kloroplast adı verilen organelde, özellikle tilakoit zarlarında gerçekleşir.\",\n      \"kaynak_alinti\": \"Fotosentez bitki hücrelerinde kloroplast adı verilen organelde gerçekleşir.\",\n      \"zorluk\": \"kolay\",\n      \"bilissel_duzey\": \"hatırlama\"\n    },\n    {\n      \"id\": 3,\n      \"soru\": \"Klorofil pigmenti en çok hangi dalga boylarını soğur?\",\n      \"secenekler\": {\"A\":\"Yeşil ışık\",\"B\":\"Kırmızı ve mavi ışık\",\"C\":\"Kırmızı ve sarı ışık\",\"D\":\"Mavi ve yeşil ışık\"},\n      \"dogru_cevap\": \"B\",\n      \"aciklama\": \"Klorofil, mavi ve kırmızı ışığı yüksek verimle soğur; yeşil ışığı ise yansıtarak yaprağın yeşil görünmesini sağlar.\",\n      \"kaynak_alinti\": \"Klorofil en çok mavi ve kırmızı ışığı soğurur, yeşil ışığı ise büyük ölçüde yansıtır; bu yüzden yapraklar yeşil görünür.\",\n      \"zorluk\": \"orta\",\n      \"bilissel_duzey\": \"anlama\"\n    },\n    {\n      \"id\": 4,\n      \"soru\": \"Calvin döngüsünde karbondioksiti organik molekülere bağlayan enzim hangisidir?\",\n      \"secenekler\": {\"A\":\"ATP sentaz\",\"B\":\"NADP+ redüktaz\",\"C\":\"RuBisCO\",\"D\":\"Fosfofruktokinaz\"},\n      \"dogru_cevap\": \"C\",\n      \"aciklama\": \"RuBisCO, CO2'yi ribuloz-1,5-bisfosfat (RuBP) ile birleştirerek organik bileşiklerin sentezine başlar; dünyada en bol bulunan proteindir.\",\n      \"kaynak_alinti\": \"Karbondioksiti bağlayan enzim RuBisCO'dur ve dünyada en bol bulunan protein olarak bilinir.\",\n      \"zorluk\": \"orta\",\n      \"bilissel_duzey\": \"hatırlama\"\n    },\n    {\n      \"id\": 5,\n      \"soru\": \"Sınırlayıcı faktör ilkesi aşağıdakilerden hangisini açıklar?\",\n      \"secenekler\": {\"A\":\"Fotosentez hızı ışık şiddeti arttıkça sınırsız artar\",\"B\":\"Tüm faktörler aynı anda artırıldığında fotosentez hızı daima artar\",\"C\":\"En düşük seviyedeki faktör artırılsa bile diğer faktörler düşükse hız artmaz\",\"D\":\"Sıcaklık arttıkça fotosentez hızı her zaman yükselir\"},\n      \"dogru_cevap\": \"C\",\n      \"aciklama\": \"Sınırlayıcı faktör ilkesi, bir süreçte en düşük seviyedeki faktörün, diğer faktörler artırılsa bile toplam hızı sınırladığını söyler.\",\n      \"kaynak_alinti\": \"Bir faktör en düşük düzeydeyse diğer faktörler artırılsa bile hız artmaz; buna sınırlayıcı faktör ilkesi denir.\",\n      \"zorluk\": \"zor\",\n      \"bilissel_duzey\": \"anlam̧a\"\n    }\n  ]\n}",
+  "veri": {
+    "uyari": null,
+    "sorular": [
+      {
+        "id": 1,
+        "soru": "Fotosentezin genel denklemi aşağıdakilerden hangisidir?",
+        "secenekler": {
+          "A": "6CO2 + 6H2O + ışık enerjisi → C6H12O6 + 6O2",
+          "B": "6CO2 + 6O2 + ışık enerjisi → C6H12O6 + 6H2O",
+          "C": "C6H12O6 + 6O2 → 6CO2 + 6H2O + ışık enerjisi",
+          "D": "6CO2 + C6H12O6 + ışık enerjisi → 6H2O + 6O2"
+        },
+        "dogru_cevap": "A",
+        "aciklama": "Fotosentezde karbondioksit ve su, ışık enerjisi yardımıyla glikoz ve oksijen üretir; verilen denklem bu süreci doğru gösterir.",
+        "kaynak_alinti": "Genel denklemi şöyledir: 6CO2 + 6H2O + ışık enerjisi → C6H12O6 + 6O2.",
+        "zorluk": "kolay",
+        "bilissel_duzey": "hatırlama"
+      },
+      {
+        "id": 2,
+        "soru": "Fotosentezin gerçekleştiği organel hangisidir?",
+        "secenekler": {
+          "A": "Mitokondri",
+          "B": "Kloroplast",
+          "C": "Ribozom",
+          "D": "Lizozom"
+        },
+        "dogru_cevap": "B",
+        "aciklama": "Fotosentez, bitki hücrelerinde kloroplast adı verilen organelde, özellikle tilakoit zarlarında gerçekleşir.",
+        "kaynak_alinti": "Fotosentez bitki hücrelerinde kloroplast adı verilen organelde gerçekleşir.",
+        "zorluk": "kolay",
+        "bilissel_duzey": "hatırlama"
+      },
+      {
+        "id": 3,
+        "soru": "Klorofil pigmenti en çok hangi dalga boylarını soğur?",
+        "secenekler": {
+          "A": "Yeşil ışık",
+          "B": "Kırmızı ve mavi ışık",
+          "C": "Kırmızı ve sarı ışık",
+          "D": "Mavi ve yeşil ışık"
+        },
+        "dogru_cevap": "B",
+        "aciklama": "Klorofil, mavi ve kırmızı ışığı yüksek verimle soğur; yeşil ışığı ise yansıtarak yaprağın yeşil görünmesini sağlar.",
+        "kaynak_alinti": "Klorofil en çok mavi ve kırmızı ışığı soğurur, yeşil ışığı ise büyük ölçüde yansıtır; bu yüzden yapraklar yeşil görünür.",
+        "zorluk": "orta",
+        "bilissel_duzey": "anlama"
+      },
+      {
+        "id": 4,
+        "soru": "Calvin döngüsünde karbondioksiti organik molekülere bağlayan enzim hangisidir?",
+        "secenekler": {
+          "A": "ATP sentaz",
+          "B": "NADP+ redüktaz",
+          "C": "RuBisCO",
+          "D": "Fosfofruktokinaz"
+        },
+        "dogru_cevap": "C",
+        "aciklama": "RuBisCO, CO2'yi ribuloz-1,5-bisfosfat (RuBP) ile birleştirerek organik bileşiklerin sentezine başlar; dünyada en bol bulunan proteindir.",
+        "kaynak_alinti": "Karbondioksiti bağlayan enzim RuBisCO'dur ve dünyada en bol bulunan protein olarak bilinir.",
+        "zorluk": "orta",
+        "bilissel_duzey": "hatırlama"
+      },
+      {
+        "id": 5,
+        "soru": "Sınırlayıcı faktör ilkesi aşağıdakilerden hangisini açıklar?",
+        "secenekler": {
+          "A": "Fotosentez hızı ışık şiddeti arttıkça sınırsız artar",
+          "B": "Tüm faktörler aynı anda artırıldığında fotosentez hızı daima artar",
+          "C": "En düşük seviyedeki faktör artırılsa bile diğer faktörler düşükse hız artmaz",
+          "D": "Sıcaklık arttıkça fotosentez hızı her zaman yükselir"
+        },
+        "dogru_cevap": "C",
+        "aciklama": "Sınırlayıcı faktör ilkesi, bir süreçte en düşük seviyedeki faktörün, diğer faktörler artırılsa bile toplam hızı sınırladığını söyler.",
+        "kaynak_alinti": "Bir faktör en düşük düzeydeyse diğer faktörler artırılsa bile hız artmaz; buna sınırlayıcı faktör ilkesi denir.",
+        "zorluk": "zor",
+        "bilissel_duzey": "anlam̧a"
+      }
+    ]
+  },
+  "adimlar": [
+    {
+      "adim": "quiz_v2",
+      "system": "Sen üniversite dersleri için sınav sorusu hazırlayan bir öğretim asistanısın.\nVerilen ders notlarından çoktan seçmeli sorular hazırla.\nHer sorunun 4 seçeneği (A, B, C, D) ve tek bir doğru cevabı olsun.\n\nYanıtını SADECE şu JSON formatında ver, başka metin ekleme:\n{\n  \"uyari\": null,\n  \"sorular\": [\n    {\n      \"id\": 1,\n      \"soru\": \"Soru metni\",\n      \"secenekler\": {\"A\": \"...\", \"B\": \"...\", \"C\": \"...\", \"D\": \"...\"},\n      \"dogru_cevap\": \"A\",\n      \"aciklama\": \"Doğru cevabın neden doğru olduğu\",\n      \"kaynak_alinti\": \"Notlardan ilgili cümle\",\n      \"zorluk\": \"kolay | orta | zor\",\n      \"bilissel_duzey\": \"hatırlama | anlama | uygulama | analiz\"\n    }\n  ]\n}",
+      "user": "Aşağıdaki ders notlarından 5 soru hazırla:\n\nFOTOSENTEZ – Biyoloji 101, 5. Hafta Ders Notları\n\nFotosentez, bitkilerin, alglerin ve bazı bakterilerin ışık enerjisini kimyasal enerjiye dönüştürdüğü süreçtir. Genel denklemi şöyledir: 6CO2 + 6H2O + ışık enerjisi → C6H12O6 + 6O2. Yani karbondioksit ve su kullanılarak glikoz ve oksijen üretilir. Açığa çıkan oksijen, suyun parçalanmasından gelir; karbondioksitten gelmez.\n\nFotosentez bitki hücrelerinde kloroplast adı verilen organelde gerçekleşir. Kloroplastın içinde tilakoit adı verilen yassı kesecikler bulunur; tilakoitlerin üst üste dizilmesiyle grana oluşur. Tilakoitlerin çevresini saran sıvıya stroma denir. Işığı soğuran temel pigment klorofildir. Klorofil en çok mavi ve kırmızı ışığı soğurur, yeşil ışığı ise büyük ölçüde yansıtır; bu yüzden yapraklar yeşil görünür.\n\nFotosentez iki aşamada incelenir. Birinci aşama ışığa bağımlı tepkimelerdir ve tilakoit zarlarında gerçekleşir. Bu aşamada su molekülleri parçalanır (fotoliz), oksijen açığa çıkar ve ATP ile NADPH üretilir. İkinci aşama ışıktan bağımsız tepkimeler, diğer adıyla Calvin döngüsüdür ve stromada gerçekleşir. Calvin döngüsünde birinci aşamada üretilen ATP ve NADPH kullanılarak karbondioksit organik moleküllere bağlanır. Karbondioksiti bağlayan enzim RuBisCO'dur ve dünyada en bol bulunan protein olarak bilinir.\n\nFotosentez hızını etkileyen faktörler şunlardır: ışık şiddeti, karbondioksit yoğunluğu, sıcaklık ve su miktarı. Işık şiddeti arttıkça fotosentez hızı belirli bir noktaya kadar artar, sonra sabit kalır; bu duruma doyma noktası denir. Sıcaklık enzimleri etkilediği için çok yüksek sıcaklıklarda fotosentez hızı düşer. Bir faktör en düşük düzeydeyse diğer faktörler artırılsa bile hız artmaz; buna sınırlayıcı faktör ilkesi denir.\n\nFotosentez ile hücresel solunum sık karıştırılır. Fotosentez enerji depolayan bir süreçtir ve yalnızca klorofil içeren canlılarda görülür. Hücresel solunum ise glikozdaki enerjiyi ATP'ye dönüştürür, mitokondride gerçekleşir ve bitkiler dahil tüm canlılarda görülür. Bitkiler gündüz de gece de solunum yapar.\n",
+      "cikti": "{\n  \"uyari\": null,\n  \"sorular\": [\n    {\n      \"id\": 1,\n      \"soru\": \"Fotosentezin genel denklemi aşağıdakilerden hangisidir?\",\n      \"secenekler\": {\"A\":\"6CO2 + 6H2O + ışık enerjisi → C6H12O6 + 6O2\",\"B\":\"6CO2 + 6O2 + ışık enerjisi → C6H12O6 + 6H2O\",\"C\":\"C6H12O6 + 6O2 → 6CO2 + 6H2O + ışık enerjisi\",\"D\":\"6CO2 + C6H12O6 + ışık enerjisi → 6H2O + 6O2\"},\n      \"dogru_cevap\": \"A\",\n      \"aciklama\": \"Fotosentezde karbondioksit ve su, ışık enerjisi yardımıyla glikoz ve oksijen üretir; verilen denklem bu süreci doğru gösterir.\",\n      \"kaynak_alinti\": \"Genel denklemi şöyledir: 6CO2 + 6H2O + ışık enerjisi → C6H12O6 + 6O2.\",\n      \"zorluk\": \"kolay\",\n      \"bilissel_duzey\": \"hatırlama\"\n    },\n    {\n      \"id\": 2,\n      \"soru\": \"Fotosentezin gerçekleştiği organel hangisidir?\",\n      \"secenekler\": {\"A\":\"Mitokondri\",\"B\":\"Kloroplast\",\"C\":\"Ribozom\",\"D\":\"Lizozom\"},\n      \"dogru_cevap\": \"B\",\n      \"aciklama\": \"Fotosentez, bitki hücrelerinde kloroplast adı verilen organelde, özellikle tilakoit zarlarında gerçekleşir.\",\n      \"kaynak_alinti\": \"Fotosentez bitki hücrelerinde kloroplast adı verilen organelde gerçekleşir.\",\n      \"zorluk\": \"kolay\",\n      \"bilissel_duzey\": \"hatırlama\"\n    },\n    {\n      \"id\": 3,\n      \"soru\": \"Klorofil pigmenti en çok hangi dalga boylarını soğur?\",\n      \"secenekler\": {\"A\":\"Yeşil ışık\",\"B\":\"Kırmızı ve mavi ışık\",\"C\":\"Kırmızı ve sarı ışık\",\"D\":\"Mavi ve yeşil ışık\"},\n      \"dogru_cevap\": \"B\",\n      \"aciklama\": \"Klorofil, mavi ve kırmızı ışığı yüksek verimle soğur; yeşil ışığı ise yansıtarak yaprağın yeşil görünmesini sağlar.\",\n      \"kaynak_alinti\": \"Klorofil en çok mavi ve kırmızı ışığı soğurur, yeşil ışığı ise büyük ölçüde yansıtır; bu yüzden yapraklar yeşil görünür.\",\n      \"zorluk\": \"orta\",\n      \"bilissel_duzey\": \"anlama\"\n    },\n    {\n      \"id\": 4,\n      \"soru\": \"Calvin döngüsünde karbondioksiti organik molekülere bağlayan enzim hangisidir?\",\n      \"secenekler\": {\"A\":\"ATP sentaz\",\"B\":\"NADP+ redüktaz\",\"C\":\"RuBisCO\",\"D\":\"Fosfofruktokinaz\"},\n      \"dogru_cevap\": \"C\",\n      \"aciklama\": \"RuBisCO, CO2'yi ribuloz-1,5-bisfosfat (RuBP) ile birleştirerek organik bileşiklerin sentezine başlar; dünyada en bol bulunan proteindir.\",\n      \"kaynak_alinti\": \"Karbondioksiti bağlayan enzim RuBisCO'dur ve dünyada en bol bulunan protein olarak bilinir.\",\n      \"zorluk\": \"orta\",\n      \"bilissel_duzey\": \"hatırlama\"\n    },\n    {\n      \"id\": 5,\n      \"soru\": \"Sınırlayıcı faktör ilkesi aşağıdakilerden hangisini açıklar?\",\n      \"secenekler\": {\"A\":\"Fotosentez hızı ışık şiddeti arttıkça sınırsız artar\",\"B\":\"Tüm faktörler aynı anda artırıldığında fotosentez hızı daima artar\",\"C\":\"En düşük seviyedeki faktör artırılsa bile diğer faktörler düşükse hız artmaz\",\"D\":\"Sıcaklık arttıkça fotosentez hızı her zaman yükselir\"},\n      \"dogru_cevap\": \"C\",\n      \"aciklama\": \"Sınırlayıcı faktör ilkesi, bir süreçte en düşük seviyedeki faktörün, diğer faktörler artırılsa bile toplam hızı sınırladığını söyler.\",\n      \"kaynak_alinti\": \"Bir faktör en düşük düzeydeyse diğer faktörler artırılsa bile hız artmaz; buna sınırlayıcı faktör ilkesi denir.\",\n      \"zorluk\": \"zor\",\n      \"bilissel_duzey\": \"anlam̧a\"\n    }\n  ]\n}",
+      "model": "openai/gpt-oss-120b",
+      "input_token": 977,
+      "output_token": 1389,
+      "sure_sn": 3.06
+    }
+  ],
+  "toplam_token": 2366,
+  "toplam_sure": 3.06,
+  "hata": null
+}

@@ -136,6 +136,7 @@ def quiz_degerlendir(veri, kaynak: str, beklenen_sayi: int) -> dict:
         "kaynak_ortusme_ort": 0.0,
         "dayanaksiz_soru": 0,
         "tekrar_eden_soru": 0,
+        "ayni_alintiya_dayanan": 0,
         "cevap_dagilimi": "",
         "uyari": None,
         "hatalar": [],
@@ -170,6 +171,14 @@ def quiz_degerlendir(veri, kaynak: str, beklenen_sayi: int) -> dict:
 
     metinler = [" ".join(normalize(str(s.get("soru", "")))) for s in sorular if isinstance(s, dict)]
     sonuc["tekrar_eden_soru"] = len(metinler) - len(set(metinler))
+
+    # Aynı kaynak cümleye dayanan fazladan soru sayısı.
+    # Testte v2, 3 cümlelik nottan 10 soru üretti: alıntılar notlarda geçtiği için kaynak örtüşmesi 1.0 çıktı,
+    # ama 10 soru aynı 3 cümleye dayanıyordu ve çoğu notlarda olmayan konulara giriyordu.
+    # Bu metrik o "notu doldurma" davranışını yakalar.
+    alintilar = [" ".join(normalize(str(s.get("kaynak_alinti", "")))) for s in sorular if isinstance(s, dict)]
+    alintilar = [a for a in alintilar if a]
+    sonuc["ayni_alintiya_dayanan"] = len(alintilar) - len(set(alintilar))
 
     cevaplar = Counter(s.get("dogru_cevap") for s in sorular if isinstance(s, dict))
     sonuc["cevap_dagilimi"] = " ".join(f"{h}:{cevaplar.get(h, 0)}" for h in SECENEK_HARFLERI)

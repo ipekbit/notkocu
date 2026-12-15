@@ -1,0 +1,23 @@
+{
+  "senaryo": "S5",
+  "gorev": "ozet",
+  "versiyon": "v1",
+  "model": "openai/gpt-oss-120b",
+  "cikti": "**Özet**\n\n- **Hücre zarı**: Hücreyi çevreleyen, madde giriş ve çıkışını düzenleyen yapıdır.  \n- **Seçici geçirgenlik**: Zar, yalnızca belirli maddelerin geçişine izin verir.  \n- **Yapısal bileşenler**:  \n  - **Fosfolipit çift katmanı**: Hidrofobik kuyruklar içte, hidrofilik başlar dışta olmak üzere iki katmandan oluşur.  \n  - **Proteinler**: Zarın işlevlerini (taşıma, sinyal iletimi, hücre tanıma vb.) sağlayan çeşitli tipte (integral ve periferik) proteinler bulunur.",
+  "veri": null,
+  "adimlar": [
+    {
+      "adim": "ozet_v1",
+      "system": "",
+      "user": "Bu ders notlarını özetle:\n\nHücre zarı, hücreyi çevreleyen ve madde giriş çıkışını kontrol eden yapıdır. Hücre zarı seçici geçirgendir. Zar, fosfolipit çift katmanından ve proteinlerden oluşur.\n",
+      "cikti": "**Özet**\n\n- **Hücre zarı**: Hücreyi çevreleyen, madde giriş ve çıkışını düzenleyen yapıdır.  \n- **Seçici geçirgenlik**: Zar, yalnızca belirli maddelerin geçişine izin verir.  \n- **Yapısal bileşenler**:  \n  - **Fosfolipit çift katmanı**: Hidrofobik kuyruklar içte, hidrofilik başlar dışta olmak üzere iki katmandan oluşur.  \n  - **Proteinler**: Zarın işlevlerini (taşıma, sinyal iletimi, hücre tanıma vb.) sağlayan çeşitli tipte (integral ve periferik) proteinler bulunur.",
+      "model": "openai/gpt-oss-120b",
+      "input_token": 128,
+      "output_token": 213,
+      "sure_sn": 8.79
+    }
+  ],
+  "toplam_token": 341,
+  "toplam_sure": 8.79,
+  "hata": null
+}

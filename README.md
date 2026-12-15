@@ -20,8 +20,9 @@ NotKoçu, öğrencinin kendi ders notlarını (PDF/TXT ya da yapıştırılmış
 | System prompt tasarımı | Tüm v2/v3 promptları, ders şablonu: ROL / GÖREV / BAĞLAM / KISITLAR / ÇIKTI FORMATI / ÖRNEKLER / BAŞARI KRİTERİ |
 | Zero-shot | `quiz_v1`, `ozet_v1`, `quiz_v2` |
 | Role prompting | Öğretim asistanı, ölçme-değerlendirme uzmanı, denetleyici editör rolleri |
-| Few-shot (karşıt örnekli) | `quiz_v3`: bir iyi ve bir kötü soru örneği |
-| Structured Output | `quiz_v2`: JSON modu, `quiz_v3`: strict JSON Schema (`core/dogrulama.py` → `QUIZ_SEMASI`) |
+| Few-shot (karşıt örnekli) | `quiz_v3`, `quiz_v4`: bir iyi ve bir kötü soru örneği |
+| Structured Output | `quiz_v2`: JSON modu, `quiz_v3`/`v4`: strict JSON Schema (`core/dogrulama.py` → `QUIZ_SEMASI`) |
+| Prompt optimizasyonu | v1 → v4: her versiyon bir önceki testin sonuçlarına göre düzeltildi (`prompts/README.md`) |
 | Prompt Chaining | Quiz zinciri: kavram çıkar → soru üret → denetle/düzelt (`zincir_*.md`) |
 | RAG | Notlar parçalara bölünür, TF-IDF ile en ilgili parçalar bulunur, sadece onlarla cevap verilir (`core/rag.py`) |
 | Doğrulama ve injection koruması | Notlar `<notlar>` etiketinde veri olarak işaretlenir; çıktı Python'da şema ve kaynak kontrolünden geçer |

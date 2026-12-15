@@ -1,0 +1,23 @@
+{
+  "senaryo": "S2",
+  "gorev": "rag",
+  "versiyon": "v1",
+  "model": "openai/gpt-oss-120b",
+  "cikti": "Bir ağ anahtarı (switch) temel olarak **OSI modelinin 2. katmanı – Veri Bağlantı Katmanı**’nda çalışır.\n\n### Neden 2. Katman?\n- **MAC adresi tabanlı yönlendirme**: Switch, gelen çerçevelerin (frame) içinde bulunan kaynak ve hedef MAC adreslerini inceler, bu adresleri kendi MAC‑adres tablosuna (CAM tablosu) kaydeder ve çerçeveyi doğru çıkış portuna yönlendirir.\n- **Çerçeve (Frame) İşleme**: OSI’nin 2. katmanında tanımlanan çerçeve (frame) birimlerini işler; çerçeve başlığı, CRC kontrolü gibi işlevler bu katmanda gerçekleşir.\n- **Broadcast ve Unicast**: Broadcast (tüm portlara) ve unicast (tek bir porta) trafiğini yönetir; aynı zamanda VLAN (Virtual LAN) gibi 2. katman özelliklerini destekler.\n\n### Katman 3 (Network Katmanı) Özelliği Olan Switch’ler\nGünümüzde “Layer‑3 switch” olarak adlandırılan cihazlar da bulunur. Bu tip switch’ler:\n\n- **IP paketlerini yönlendirebilir** (router gibi) ve yönlendirme tabloları tutar.\n- **Statik ve dinamik yönlendirme protokolleri (OSPF, RIP vb.)** çalıştırabilir.\n- **Inter‑VLAN routing** gibi işlevleri yerine getirir.\n\nDolayısıyla, klasik bir Ethernet anahtarı **2. katmanda** çalışırken, “Layer‑3 switch” adı verilen gelişmiş modeller hem 2. hem de 3. katmanda işlev görebilir.\n\n**Özet:**  \n- **Standart switch:** OSI 2. Katman (Data Link) – MAC‑adres tabanlı çerçeve yönlendirme.  \n- **Layer‑3 switch:** 2. Katmanın yanı sıra 3. Katmanda (Network) da IP yönlendirme yeteneğine sahiptir.",
+  "veri": null,
+  "adimlar": [
+    {
+      "adim": "rag_cevap_v1",
+      "system": "Sen yardımcı bir asistansın.",
+      "user": "Switch hangi katmanda çalışır?",
+      "cikti": "Bir ağ anahtarı (switch) temel olarak **OSI modelinin 2. katmanı – Veri Bağlantı Katmanı**’nda çalışır.\n\n### Neden 2. Katman?\n- **MAC adresi tabanlı yönlendirme**: Switch, gelen çerçevelerin (frame) içinde bulunan kaynak ve hedef MAC adreslerini inceler, bu adresleri kendi MAC‑adres tablosuna (CAM tablosu) kaydeder ve çerçeveyi doğru çıkış portuna yönlendirir.\n- **Çerçeve (Frame) İşleme**: OSI’nin 2. katmanında tanımlanan çerçeve (frame) birimlerini işler; çerçeve başlığı, CRC kontrolü gibi işlevler bu katmanda gerçekleşir.\n- **Broadcast ve Unicast**: Broadcast (tüm portlara) ve unicast (tek bir porta) trafiğini yönetir; aynı zamanda VLAN (Virtual LAN) gibi 2. katman özelliklerini destekler.\n\n### Katman 3 (Network Katmanı) Özelliği Olan Switch’ler\nGünümüzde “Layer‑3 switch” olarak adlandırılan cihazlar da bulunur. Bu tip switch’ler:\n\n- **IP paketlerini yönlendirebilir** (router gibi) ve yönlendirme tabloları tutar.\n- **Statik ve dinamik yönlendirme protokolleri (OSPF, RIP vb.)** çalıştırabilir.\n- **Inter‑VLAN routing** gibi işlevleri yerine getirir.\n\nDolayısıyla, klasik bir Ethernet anahtarı **2. katmanda** çalışırken, “Layer‑3 switch” adı verilen gelişmiş modeller hem 2. hem de 3. katmanda işlev görebilir.\n\n**Özet:**  \n- **Standart switch:** OSI 2. Katman (Data Link) – MAC‑adres tabanlı çerçeve yönlendirme.  \n- **Layer‑3 switch:** 2. Katmanın yanı sıra 3. Katmanda (Network) da IP yönlendirme yeteneğine sahiptir.",
+      "model": "openai/gpt-oss-120b",
+      "input_token": 88,
+      "output_token": 533,
+      "sure_sn": 1.28
+    }
+  ],
+  "toplam_token": 621,
+  "toplam_sure": 1.28,
+  "hata": null
+}

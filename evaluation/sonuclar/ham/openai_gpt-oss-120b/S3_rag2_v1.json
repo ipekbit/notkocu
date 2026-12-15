@@ -1,0 +1,23 @@
+{
+  "senaryo": "S3",
+  "gorev": "rag",
+  "versiyon": "v1",
+  "model": "openai/gpt-oss-120b",
+  "cikti": "Mecelle (Mecelle-i Ahkâm-ı Adliye) ‘yi hazırlayan komisyonun başkanı **Ahmed Cevdet Paşa**’dır.  \n\n- **Ahmed Cevdet Paşa** (1822‑1895), Osmanlı Devleti’nin 19. yüzyılda yürüttüğü hukuki reformların öncülerinden biri olarak, özellikle medeni hukuk alanında modern bir kanun kitabı oluşturma görevini üstlenmiştir.  \n- 1869‑1876 yılları arasında kurulan “Mecelle Komisyonu”nun başkanlığını yapmış ve komisyonun çalışmalarını yönlendirmiştir.  \n- Bu çerçevede, İslam hukuku ilkelerine dayalı ancak çağın ihtiyaçlarına uygun bir medeni kanun olan **Mecelle** 1876‑1877 yıllarında tamamlanmış ve 1877‑1878 Osmanlı Meclisi’nde kabul edilmiştir.  \n\nDolayısıyla, Mecelle’nin hazırlanmasındaki en üst sorumluluk ve liderlik görevi Ahmed Cevdet Paşa’ya aittir.",
+  "veri": null,
+  "adimlar": [
+    {
+      "adim": "rag_cevap_v1",
+      "system": "Sen yardımcı bir asistansın.",
+      "user": "Mecelle'yi hazırlayan komisyonun başkanı kimdir?",
+      "cikti": "Mecelle (Mecelle-i Ahkâm-ı Adliye) ‘yi hazırlayan komisyonun başkanı **Ahmed Cevdet Paşa**’dır.  \n\n- **Ahmed Cevdet Paşa** (1822‑1895), Osmanlı Devleti’nin 19. yüzyılda yürüttüğü hukuki reformların öncülerinden biri olarak, özellikle medeni hukuk alanında modern bir kanun kitabı oluşturma görevini üstlenmiştir.  \n- 1869‑1876 yılları arasında kurulan “Mecelle Komisyonu”nun başkanlığını yapmış ve komisyonun çalışmalarını yönlendirmiştir.  \n- Bu çerçevede, İslam hukuku ilkelerine dayalı ancak çağın ihtiyaçlarına uygun bir medeni kanun olan **Mecelle** 1876‑1877 yıllarında tamamlanmış ve 1877‑1878 Osmanlı Meclisi’nde kabul edilmiştir.  \n\nDolayısıyla, Mecelle’nin hazırlanmasındaki en üst sorumluluk ve liderlik görevi Ahmed Cevdet Paşa’ya aittir.",
+      "model": "openai/gpt-oss-120b",
+      "input_token": 96,
+      "output_token": 384,
+      "sure_sn": 1.17
+    }
+  ],
+  "toplam_token": 480,
+  "toplam_sure": 1.17,
+  "hata": null
+}

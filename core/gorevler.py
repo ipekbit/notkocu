@@ -8,6 +8,8 @@ böylece testte ölçtüğümüz şey, kullanıcının arayüzde gördüğü şe
 import json
 from dataclasses import dataclass, field
 
+from groq import APIStatusError
+
 from core.llm import llm_cagir, LLMYaniti, VARSAYILAN_MODEL
 from core.prompts import hazirla
 from core.dogrulama import json_ayikla, QUIZ_SEMASI
@@ -16,12 +18,14 @@ from core.rag import NotIndeksi, baglam_metni
 # Çok uzun notlar context window'u ve token maliyetini şişirir (bkz. W1 "Uzun Bağlam Problemi").
 MAX_NOT_KARAKTER = 15000
 
-VERSIYONLAR = ["v1", "v2", "v3"]
+VERSIYONLAR = ["v1", "v2", "v3", "v4"]
 
 VERSIYON_ACIKLAMALARI = {
     "v1": "Zero-shot, system prompt yok, serbest metin çıktı (başlangıç noktası)",
     "v2": "Role prompting + system prompt + JSON modu (json_object)",
     "v3": "Tam şablon (rol/görev/bağlam/kısıt/format/başarı kriteri) + few-shot + strict JSON Schema",
+    "v4": "v3 + test sonuçlarına göre düzeltmeler: sayısal uzunluk sınırı, soru uydurmaya karşı kural, "
+          "şema hatasında yeniden deneme ve yedek mod",
 }
 
 
@@ -73,18 +77,62 @@ def _adim_kaydi(ad: str, system: str, user: str, yanit: LLMYaniti) -> dict:
     }
 
 
+def ozet_sinirlari(notlar: str) -> dict:
+    """ozet_v4 için nota göre sayısal sınırlar.
+    Testte "notun %30'u" gibi oransal bir sınır modele yetmedi (özetler nottan uzun çıktı).
+    Bu yüzden v4'te modele doğrudan kelime ve madde sayısı veriyoruz."""
+    kelime = len(notlar.split())
+    return {
+        "MAX_KELIME": max(80, round(kelime * 0.5)),
+        "MAX_KAVRAM": min(8, max(3, kelime // 60)),
+        "MAX_MADDE": min(7, max(3, kelime // 60)),
+        "MAX_KART": 3 if kelime < 500 else 5,
+    }
+
+
 # ── 1) ÖZET ────────────────────────────────────────────────────────────────
-def ozet_uret(istemci, notlar: str, versiyon: str = "v3",
+def ozet_uret(istemci, notlar: str, versiyon: str = "v4",
               model: str = VARSAYILAN_MODEL, temperature: float = 0.3) -> GorevSonucu:
-    system, user = hazirla(f"ozet_{versiyon}", NOTLAR=notlar)
+    system, user = hazirla(f"ozet_{versiyon}", NOTLAR=notlar, **ozet_sinirlari(notlar))
     yanit = llm_cagir(istemci, system, user, model=model, temperature=temperature, max_tokens=3000)
     return GorevSonucu(cikti=yanit.metin, adimlar=[_adim_kaydi(f"ozet_{versiyon}", system, user, yanit)])
 
 
+def _sema_hatasi_mi(hata: Exception) -> bool:
+    """Groq strict modda bile bazen şemaya uymayan çıktıyı 400 json_validate_failed hatasıyla reddeder.
+    (Testte v3, 6 senaryonun 2'sinde bu yüzden hiç çıktı veremedi.)"""
+    return isinstance(hata, APIStatusError) and "json_validate_failed" in str(hata)
+
+
+def _saglam_json_cagri(istemci, system, user, model, temperature, adim_adi, adimlar) -> LLMYaniti:
+    """v4: Önce strict şema ile dene. Şema hatası gelirse bir kez daha dene.
+    Yine olmazsa JSON moduna düş; şema kontrolünü zaten Python tarafında yapıyoruz (core/dogrulama.py)."""
+    denemeler = [("strict", _schema_format(model)), ("strict_tekrar", _schema_format(model)),
+                 ("json_modu_yedek", {"type": "json_object"})]
+    for ad, response_format in denemeler:
+        try:
+            yanit = llm_cagir(istemci, system, user, model=model, temperature=temperature,
+                              max_tokens=6000, response_format=response_format)
+            adimlar.append(_adim_kaydi(f"{adim_adi}_{ad}", system, user, yanit))
+            return yanit
+        except APIStatusError as e:
+            if not _sema_hatasi_mi(e):
+                raise
+            adimlar.append({"adim": f"{adim_adi}_{ad}_SEMA_HATASI", "system": system, "user": user,
+                            "cikti": str(e)[:2000], "model": model, "input_token": 0,
+                            "output_token": 0, "sure_sn": 0})
+    raise RuntimeError("Model üç denemede de geçerli JSON üretemedi.")
+
+
 # ── 2) QUIZ: tek adım ──────────────────────────────────────────────────────
-def quiz_uret(istemci, notlar: str, soru_sayisi: int = 5, versiyon: str = "v3",
+def quiz_uret(istemci, notlar: str, soru_sayisi: int = 5, versiyon: str = "v4",
               model: str = VARSAYILAN_MODEL, temperature: float = 0.3) -> GorevSonucu:
     system, user = hazirla(f"quiz_{versiyon}", NOTLAR=notlar, SORU_SAYISI=soru_sayisi)
+
+    if versiyon == "v4":
+        adimlar = []
+        yanit = _saglam_json_cagri(istemci, system, user, model, temperature, "quiz_v4", adimlar)
+        return GorevSonucu(cikti=yanit.metin, veri=json_ayikla(yanit.metin), adimlar=adimlar)
 
     if versiyon == "v1":
         response_format = None                      # serbest metin
