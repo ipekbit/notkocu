@@ -7,6 +7,7 @@ import json
 import os
 
 import streamlit as st
+from dotenv import load_dotenv
 from pypdf import PdfReader
 
 from core.llm import istemci_olustur, MODELLER, VARSAYILAN_MODEL
@@ -16,6 +17,20 @@ from core.dogrulama import quiz_degerlendir, ozet_degerlendir
 from core.rag import NotIndeksi, kaynak_atiflari
 
 st.set_page_config(page_title="NotKoçu", page_icon="📚", layout="wide")
+
+# API anahtarını .env dosyasından (yerel) ya da st.secrets'tan (Streamlit Cloud) oku.
+# Böylece anahtarı her seferinde elle girmek gerekmez.
+load_dotenv()
+
+
+def kayitli_anahtar() -> str:
+    try:
+        if "GROQ_API_KEY" in st.secrets:
+            return st.secrets["GROQ_API_KEY"]
+    except Exception:  # secrets.toml yoksa Streamlit hata verir
+        pass
+    return os.environ.get("GROQ_API_KEY", "")
+
 
 # ── Oturum durumu ──────────────────────────────────────────────────────────
 for anahtar, varsayilan in {"notlar": "", "indeks": None, "ozet": None,
@@ -28,8 +43,9 @@ with st.sidebar:
     st.header("⚙️ Ayarlar")
     api_key = st.text_input(
         "Groq API Key", type="password",
-        value=os.environ.get("GROQ_API_KEY", ""),
-        help="console.groq.com adresinden ücretsiz alınır. Anahtar hiçbir yere kaydedilmez.",
+        value=kayitli_anahtar(),
+        help="console.groq.com adresinden ücretsiz alınır. .env dosyasına yazarsanız "
+             "her seferinde girmeniz gerekmez.",
     )
     model = st.selectbox("Model", MODELLER, index=MODELLER.index(VARSAYILAN_MODEL))
     versiyon = st.radio("Prompt versiyonu", VERSIYONLAR, index=2, horizontal=True)

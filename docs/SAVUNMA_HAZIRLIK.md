@@ -33,7 +33,7 @@ _(Test sonuçlarına göre doldurun: muhtemelen JSON geçerliliği v1→v2'de, k
 Her sonucun altındaki "Kullanılan promptlar ve ham çıktılar" bölümünde system prompt, user prompt, ham çıktı, token ve süre görünüyor.
 
 **11. API anahtarını nasıl koruyorsun?**
-Kodda yok. `GROQ_API_KEY` ortam değişkeninden ya da arayüzdeki şifre alanından alınıyor; `.env` dosyası `.gitignore` içinde.
+Kodda yok. `.env` dosyasından (python-dotenv), ortam değişkeninden ya da arayüzdeki şifre alanından alınıyor; `.env` dosyası `.gitignore` içinde.
 
 **12. 429 (rate limit) hatası gelirse ne oluyor?**
 Exponential backoff ile tekrar deneniyor: 2, 4, 8 saniye (Demo 3 ve 4'teki yöntem). 401 ve 400 hatalarında tekrar denenmiyor çünkü anlamsız. (`core/llm.py`)

@@ -42,13 +42,15 @@ source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-API anahtarını [console.groq.com](https://console.groq.com) adresinden ücretsiz alın ve ortam değişkeni olarak tanımlayın (ya da uygulamanın sol menüsüne yapıştırın):
+API anahtarını [console.groq.com](https://console.groq.com) adresinden ücretsiz alın. Proje klasöründe `.env` adlı bir dosya oluşturup içine şunu yazın (`.env.example` dosyasını örnek alabilirsiniz):
 
-```bash
-export GROQ_API_KEY=gsk_...       # Windows PowerShell: $env:GROQ_API_KEY="gsk_..."
+```
+GROQ_API_KEY=gsk_...
 ```
 
-> ⚠️ API anahtarını asla koda yazmayın ve repoya eklemeyin. `.env` dosyası `.gitignore` içindedir.
+Uygulama ve test scripti anahtarı bu dosyadan otomatik okur. İsterseniz anahtarı uygulamanın sol menüsüne de yapıştırabilirsiniz.
+
+> ⚠️ API anahtarını asla koda yazmayın ve repoya eklemeyin. `.env` dosyası `.gitignore` içinde olduğu için GitHub'a yüklenmez.
 
 ## Çalıştırma
 

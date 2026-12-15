@@ -3,7 +3,7 @@ Değerlendirme scripti: tüm test senaryolarını tüm prompt versiyonlarıyla �
 ham çıktıları kaydeder ve otomatik metriklerle karşılaştırma tablosu üretir.
 
 Kullanım (proje kök klasöründen):
-    export GROQ_API_KEY=gsk_...
+    (GROQ_API_KEY, proje klasöründeki .env dosyasından okunur)
     python -m evaluation.degerlendir                       # her şey
     python -m evaluation.degerlendir --gorev quiz          # sadece quiz
     python -m evaluation.degerlendir --senaryo S1 S2       # sadece bazı senaryolar
@@ -19,6 +19,8 @@ import csv
 import json
 import time
 from pathlib import Path
+
+from dotenv import load_dotenv
 
 from core import llm
 from core.llm import istemci_olustur, VARSAYILAN_MODEL
@@ -235,6 +237,7 @@ def main():
     p.add_argument("--bekleme", type=float, default=3.0, help="İstekler arası bekleme (sn)")
     p.add_argument("--sadece-rapor", action="store_true")
     a = p.parse_args()
+    load_dotenv()  # GROQ_API_KEY'i .env dosyasından oku
 
     if not a.sadece_rapor:
         llm.MAX_DENEME = 6  # toplu testte rate limit'e karşı daha sabırlı ol
