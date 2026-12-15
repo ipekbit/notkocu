@@ -1,0 +1,11 @@
+FOTOSENTEZ – Biyoloji 101, 5. Hafta Ders Notları
+
+Fotosentez, bitkilerin, alglerin ve bazı bakterilerin ışık enerjisini kimyasal enerjiye dönüştürdüğü süreçtir. Genel denklemi şöyledir: 6CO2 + 6H2O + ışık enerjisi → C6H12O6 + 6O2. Yani karbondioksit ve su kullanılarak glikoz ve oksijen üretilir. Açığa çıkan oksijen, suyun parçalanmasından gelir; karbondioksitten gelmez.
+
+Fotosentez bitki hücrelerinde kloroplast adı verilen organelde gerçekleşir. Kloroplastın içinde tilakoit adı verilen yassı kesecikler bulunur; tilakoitlerin üst üste dizilmesiyle grana oluşur. Tilakoitlerin çevresini saran sıvıya stroma denir. Işığı soğuran temel pigment klorofildir. Klorofil en çok mavi ve kırmızı ışığı soğurur, yeşil ışığı ise büyük ölçüde yansıtır; bu yüzden yapraklar yeşil görünür.
+
+Fotosentez iki aşamada incelenir. Birinci aşama ışığa bağımlı tepkimelerdir ve tilakoit zarlarında gerçekleşir. Bu aşamada su molekülleri parçalanır (fotoliz), oksijen açığa çıkar ve ATP ile NADPH üretilir. İkinci aşama ışıktan bağımsız tepkimeler, diğer adıyla Calvin döngüsüdür ve stromada gerçekleşir. Calvin döngüsünde birinci aşamada üretilen ATP ve NADPH kullanılarak karbondioksit organik moleküllere bağlanır. Karbondioksiti bağlayan enzim RuBisCO'dur ve dünyada en bol bulunan protein olarak bilinir.
+
+Fotosentez hızını etkileyen faktörler şunlardır: ışık şiddeti, karbondioksit yoğunluğu, sıcaklık ve su miktarı. Işık şiddeti arttıkça fotosentez hızı belirli bir noktaya kadar artar, sonra sabit kalır; bu duruma doyma noktası denir. Sıcaklık enzimleri etkilediği için çok yüksek sıcaklıklarda fotosentez hızı düşer. Bir faktör en düşük düzeydeyse diğer faktörler artırılsa bile hız artmaz; buna sınırlayıcı faktör ilkesi denir.
+
+Fotosentez ile hücresel solunum sık karıştırılır. Fotosentez enerji depolayan bir süreçtir ve yalnızca klorofil içeren canlılarda görülür. Hücresel solunum ise glikozdaki enerjiyi ATP'ye dönüştürür, mitokondride gerçekleşir ve bitkiler dahil tüm canlılarda görülür. Bitkiler gündüz de gece de solunum yapar.

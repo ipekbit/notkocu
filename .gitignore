@@ -1,0 +1,9 @@
+# API anahtarı asla repoya girmemeli
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+

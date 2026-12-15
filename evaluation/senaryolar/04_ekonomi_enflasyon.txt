@@ -1,0 +1,11 @@
+MAKROEKONOMİ – Enflasyon Ders Notları
+
+Enflasyon, bir ekonomide mal ve hizmet fiyatlarının genel düzeyinin sürekli olarak artmasıdır. Tek bir malın fiyatının artması enflasyon değildir; fiyatlar genel düzeyinin sürekli artışı gerekir. Enflasyon, paranın satın alma gücünün azalması anlamına gelir. Türkiye'de enflasyon, TÜİK tarafından Tüketici Fiyat Endeksi (TÜFE) ile ölçülür. TÜFE, temsili bir hanehalkının satın aldığı mal ve hizmet sepetinin fiyatındaki değişimi izler.
+
+Enflasyon nedenlerine göre iki ana türe ayrılır. Talep enflasyonu, toplam talebin toplam arzdan hızlı artması sonucu oluşur; örneğin para arzındaki hızlı artış ya da kamu harcamalarının artması talep enflasyonuna yol açabilir. Maliyet enflasyonu ise üretim maliyetlerinin, örneğin enerji fiyatlarının, ücretlerin veya döviz kurunun artması sonucu oluşur. Ekonomide durgunluk ile yüksek enflasyonun aynı anda görülmesine stagflasyon denir. Fiyatlar genel düzeyinin sürekli düşmesine ise deflasyon denir; deflasyon, enflasyon hızının azalması anlamına gelen dezenflasyon ile karıştırılmamalıdır.
+
+Enflasyonun etkileri şunlardır: Sabit gelirliler (memurlar, emekliler) enflasyondan olumsuz etkilenir çünkü gelirleri fiyatlar kadar hızlı artmaz. Borçlular kazançlı, alacaklılar zararlı çıkar; çünkü borç geri ödendiğinde paranın değeri düşmüştür. Gelecekle ilgili belirsizlik arttığı için yatırımlar azalabilir.
+
+Merkez bankaları enflasyonla mücadelede para politikası araçlarını kullanır. Türkiye'de bu görev Türkiye Cumhuriyet Merkez Bankası'na (TCMB) aittir. Temel araç politika faizidir: faizin artırılması kredileri pahalılaştırır, harcamaları ve talebi azaltır, böylece enflasyonu düşürmeyi amaçlar. Buna sıkı para politikası denir. Açık piyasa işlemleri ve zorunlu karşılık oranları da diğer para politikası araçlarıdır. Hükümet ise kamu harcamalarını azaltma veya vergileri artırma gibi maliye politikası araçlarıyla enflasyonla mücadeleye katkı sağlar.
+
+Reel faiz, nominal faiz oranından enflasyon oranının çıkarılmasıyla yaklaşık olarak hesaplanır. Örneğin nominal faiz %40, enflasyon %30 ise reel faiz yaklaşık %10'dur.

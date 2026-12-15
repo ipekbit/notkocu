@@ -1,0 +1,1 @@
+Hücre zarı, hücreyi çevreleyen ve madde giriş çıkışını kontrol eden yapıdır. Hücre zarı seçici geçirgendir. Zar, fosfolipit çift katmanından ve proteinlerden oluşur.
