@@ -16,7 +16,7 @@ Sınava hazırlanırken ders notlarını yeniden okumak yaygın bir yöntemdir; 
 - **Kapsam dışına çıkma:** Model, dersin çerçevesi yerine kendi genel bilgisiyle yanıt vermektedir.
 - **Tutarsız çıktı:** Yanıtın formatı her seferinde değiştiği için çıktı bir quiz uygulamasına dönüştürülememektedir.
 
-Bu projede söz konusu sorunları gidermeyi amaçlayan NotKoçu adlı bir web uygulaması geliştirdim. Kullanıcı kendi ders notunu (PDF ya da metin) yüklediğinde uygulama:
+Bu projede söz konusu sorunları gidermeyi amaçlayan NotKoçu adlı bir web uygulaması geliştirilmiştir. Kullanıcı kendi ders notunu (PDF ya da metin) yüklediğinde uygulama:
 
 1. Sınav öncesinde kısa sürede okunabilecek bir tekrar özeti oluşturur,
 2. Notlardan çoktan seçmeli sorular üretir; öğrenci soruları uygulama içinde çözer, puanını, açıklamaları ve her sorunun notlarda dayandığı cümleyi görür,
@@ -31,31 +31,31 @@ Projeyi sıradan bir "PDF ile sohbet" uygulamasından ayıran üç özellik bulu
 
 ## 2. Model seçimi
 
-Derste kullanılan altyapıyla uyumlu olması nedeniyle Groq API'yi tercih ettim. Groq'un ücretsiz bir katman sunması, yüksek hızda çalışması ve derste kullandığımız `groq` kütüphanesiyle doğrudan çağrılabilmesi bu tercihte belirleyici oldu.
+Model sağlayıcısı olarak Groq API tercih edilmiştir. Groq'un ücretsiz bir katman sunması, yüksek hızda çalışması ve OpenAI uyumlu bir arayüze sahip resmi `groq` Python kütüphanesiyle kolayca kullanılabilmesi bu tercihte belirleyici olmuştur.
 
-Başlangıçta derste kullanılan `llama-3.3-70b-versatile` modelini kullanmayı planlamıştım. Ancak Groq dokümantasyonunu incelediğimde Llama 3.x modellerinin ücretsiz katmanda 16 Ağustos 2026 itibarıyla kullanımdan kaldırıldığını gördüm. Groq'un bu modelin yerine önerdiği `openai/gpt-oss-120b` modelini seçtim. Bu modelin ek bir avantajı "strict JSON Schema" desteğidir; bu özellik sayesinde modelin çıktısı önceden tanımlanmış bir şemaya uymaya zorlanabilmektedir. Quiz üretiminde çıktının otomatik işlenmesi gerektiğinden bu özellik proje açısından önemliydi.
+Başlangıçta `llama-3.3-70b-versatile` modelinin kullanılması planlanmıştır. Ancak Groq dokümantasyonunda Llama 3.x modellerinin ücretsiz katmanda 16 Ağustos 2026 itibarıyla kullanımdan kaldırıldığı görülmüştür. Bu nedenle Groq'un söz konusu modelin yerine önerdiği `openai/gpt-oss-120b` modeli seçilmiştir. Bu modelin ek bir avantajı "strict JSON Schema" desteğidir; bu özellik sayesinde modelin çıktısı önceden tanımlanmış bir şemaya uymaya zorlanabilmektedir. Quiz üretiminde çıktının otomatik işlenmesi gerektiğinden bu özellik proje açısından önemliydi.
 
-Karşılaştırma yapılabilmesi için uygulamaya iki model daha ekledim:
+Karşılaştırma yapılabilmesi için uygulamaya iki model daha eklenmiştir:
 - `openai/gpt-oss-20b`: Aynı model ailesinin daha küçük ve daha hızlı sürümü.
 - `qwen/qwen3.8-27b`: Farklı bir model ailesine (Alibaba Qwen) ait bir model.
 
-Parametreleri görevlerin gereksinimlerine göre belirledim. Quiz ve özet üretiminde, çıktının tutarlı olması ancak tamamen tekdüze olmaması için temperature değerini 0.3 olarak ayarladım. Doğruluğun öncelikli olduğu kavram çıkarma, denetim ve notlara soru sorma adımlarında ise 0.1 değerini kullandım. `max_tokens` değerini her görev için ayrı olarak sabitledim (özet 3000, quiz 6000, soru-cevap 1500).
+Parametreler görevlerin gereksinimlerine göre belirlenmiştir. Quiz ve özet üretiminde, çıktının tutarlı olması ancak tamamen tekdüze olmaması için temperature değeri 0.3 olarak ayarlanmıştır. Doğruluğun öncelikli olduğu kavram çıkarma, denetim ve notlara soru sorma adımlarında ise 0.1 değeri kullanılmıştır. `max_tokens` değeri her görev için ayrı olarak sabitlenmiştir (özet 3000, quiz 6000, soru-cevap 1500).
 
 ## 3. Uygulamanın yapısı
 
 Kullanıcı notunu yüklediğinde notlar önce küçük parçalara bölünmekte ve arama yapılabilecek şekilde indekslenmektedir. Ardından kullanıcı özet, quiz ya da notlara soru sorma özelliklerinden birini seçmektedir. Quiz üretimi için iki yöntem sunulmaktadır: tek bir promptla üretim veya üç adımlı prompt zinciri (kavram çıkarma, soru üretme ve denetim). Seçilen özellikten bağımsız olarak istek Groq API üzerinden gpt-oss-120b modeline iletilmektedir. Modelden dönen yanıt, kullanıcıya gösterilmeden önce Python tarafında doğrulanmakta (JSON yapısı, şemaya uyum ve soruların notlara dayanması) ve ardından Streamlit arayüzünde sunulmaktadır.
 
-Geliştirme sürecinde aşağıdaki tasarım ilkelerini benimsedim:
+Geliştirme sürecinde aşağıdaki tasarım ilkeleri benimsenmiştir:
 
 - **Promptların koddan ayrılması.** Her prompt `prompts/` klasöründe ayrı bir dosya olarak tutulmaktadır (`quiz_v1.md`, `quiz_v2.md` vb.). Böylece prompt üzerinde yapılan değişiklikler kodu etkilememekte ve versiyonlar kolayca karşılaştırılabilmektedir.
 - **Uygulama ile test scriptinin aynı fonksiyonları kullanması.** Bu sayede testlerde ölçülen davranış, kullanıcının arayüzde karşılaştığı davranışla birebir aynıdır.
-- **Model çıktısının doğrulanması.** Derste ele alınan "output parsing ve doğrulama katmanı" ilkesi doğrultusunda, her quizi Python tarafında kontrol eden bir doğrulama modülü yazdım (`core/dogrulama.py`).
+- **Model çıktısının doğrulanması.** "Output parsing ve doğrulama katmanı" ilkesi doğrultusunda, her quizi Python tarafında kontrol eden bir doğrulama modülü geliştirilmiştir (`core/dogrulama.py`).
 
 ## 4. Prompt tasarımı
 
 ### 4.1 Kullanılan şablon
 
-v3 ve v4 promptlarını, derste ele alınan "İyi Prompt Şablonu"na göre yapılandırdım. Buna göre her prompt sırasıyla şu bölümlerden oluşmaktadır: ROL (modelin hangi uzmanlık perspektifinden yanıt vereceği), GÖREV (yapılacak işin tanımı), BAĞLAM (çıktının hedef kitlesi ve kullanım amacı), KISITLAR (kaçınılması gerekenler ve bilinmeyen durumlarda izlenecek davranış), ÇIKTI FORMATI, ÖRNEKLER, BAŞARI KRİTERİ ve DOĞRULAMA (yanıtı göndermeden önce yapılacak kontroller).
+v3 ve v4 promptları, ders kapsamında ele alınan "İyi Prompt Şablonu"na göre yapılandırılmıştır. Buna göre her prompt sırasıyla şu bölümlerden oluşmaktadır: ROL (modelin hangi uzmanlık perspektifinden yanıt vereceği), GÖREV (yapılacak işin tanımı), BAĞLAM (çıktının hedef kitlesi ve kullanım amacı), KISITLAR (kaçınılması gerekenler ve bilinmeyen durumlarda izlenecek davranış), ÇIKTI FORMATI, ÖRNEKLER, BAŞARI KRİTERİ ve DOĞRULAMA (yanıtı göndermeden önce yapılacak kontroller).
 
 ### 4.2 Örnek: Quiz promptu (v3, kısaltılmış)
 
@@ -68,11 +68,11 @@ Promptların tam metinleri repodaki `prompts/` klasöründe yer almaktadır.
 
 - **Notların `<notlar>...</notlar>` etiketleri arasına alınması.** Bu yapı, talimat ile verinin birbirinden ayrılmasını sağlamakta ve notun içine gizlenmiş talimatlara (prompt injection) karşı bir koruma katmanı oluşturmaktadır.
 - **`kaynak_alinti` alanının zorunlu tutulması.** Bu alan modeli notlara dayanmaya yönlendirmekte, daha da önemlisi halüsinasyonun ölçülebilmesini sağlamaktadır: Alıntı notlarda bulunmuyorsa sorunun uydurulmuş olma olasılığı yüksektir.
-- **`uyari` alanının eklenmesi.** Derste ele alınan "bilinmeyen durumlarda davranış tanımlama" ilkesi doğrultusunda, not yetersiz olduğunda modelin soru uydurmak yerine daha az soru üretmesi ve gerekçesini bu alana yazması istenmiştir.
+- **`uyari` alanının eklenmesi.** "Bilinmeyen durumlarda davranış tanımlama" ilkesi doğrultusunda, not yetersiz olduğunda modelin soru uydurmak yerine daha az soru üretmesi ve gerekçesini bu alana yazması istenmiştir.
 - **Few-shot örneğinin farklı bir dersten (fizik) seçilmesi.** Örneğin test notlarıyla aynı konudan seçilmesi, modelin içeriği kopyalamasına yol açabilirdi. Farklı bir konu seçilerek modelin yalnızca biçimi öğrenmesi amaçlanmıştır.
 - **İyi örneğin yanında kötü örneğe de yer verilmesi.** Modelin kaçınması gereken hatalar (notlarda olmayan bilgiye dayanan soru, "Hepsi" seçeneği) somut olarak gösterilmiştir.
 - **Notlara soru sorma bölümünde sabit bir red cümlesi kullanılması** ("Bu bilgi notlarında yer almıyor."). Bu sayede modelin bilgi uydurup uydurmadığı otomatik olarak test edilebilmektedir.
-- **Özet promptunda hedefin baştan tanımlanması:** "Sınavdan önceki akşam 10 dakikada okunacak bir özet." Bu, derste ele alınan outcome-first yaklaşımının bir uygulamasıdır.
+- **Özet promptunda hedefin baştan tanımlanması:** "Sınavdan önceki akşam 10 dakikada okunacak bir özet." Bu, outcome-first yaklaşımının bir uygulamasıdır.
 
 ## 5. Uygulanan Prompt Engineering teknikleri
 
@@ -84,13 +84,13 @@ Promptların tam metinleri repodaki `prompts/` klasöründe yer almaktadır.
 4. **Structured Output:** v2'de JSON modu (`json_object`), v3 ve v4'te ise `json_schema` ile `strict: true` kullanılmıştır. JSON modu yalnızca çıktının geçerli bir JSON olmasını garanti ederken strict şema, alanların ve değerlerin de tanımlanan şemaya uymasını zorunlu kılmaktadır.
 5. **Prompt chaining:** Quiz üretimi üç adıma bölünmüştür: Önce notlardan temel kavramlar çıkarılmakta, ardından bu kavramlardan sorular üretilmekte, son adımda ise ayrı bir prompt soruları denetleyip gerektiğinde düzeltmektedir. Her adımın çıktısı bir sonraki adımın girdisini oluşturmaktadır.
 6. **RAG (Retrieval Augmented Generation):** Notlar, birbirleriyle 30 kelime örtüşen yaklaşık 120 kelimelik parçalara bölünmektedir; örtüşme, bir cümlenin iki parça arasında bölünerek anlamını yitirmesini önlemek amacıyla kullanılmıştır. Kullanıcı bir soru sorduğunda TF-IDF ve kosinüs benzerliği ile soruya en yakın 3 parça belirlenmekte ve yalnızca bu parçalar modele bağlam olarak verilmektedir. Model, yanıtında kullandığı parçayı `[Parça N]` biçiminde belirtmektedir.
-   Groq platformu embedding modeli sunmadığından anlamsal embedding yerine TF-IDF yöntemini tercih ettim. Tek bir ders notu ölçeğinde kelime tabanlı arama yeterli sonuç vermiş ve ek bir servise ihtiyaç duyulmamıştır.
+   Groq platformu embedding modeli sunmadığından anlamsal embedding yerine TF-IDF yöntemi tercih edilmiştir. Tek bir ders notu ölçeğinde kelime tabanlı arama yeterli sonuç vermiş ve ek bir servise ihtiyaç duyulmamıştır.
 
 ## 6. Test tasarımı
 
 ### 6.1 Test senaryoları
 
-Uygulamanın farklı koşullardaki davranışını incelemek için altı test notu hazırladım:
+Uygulamanın farklı koşullardaki davranışını incelemek için altı test notu hazırlanmıştır:
 
 - **S1, Biyoloji (Fotosentez):** Kavramsal ve sayısal bilgiler ile fotosentez ve solunum gibi sıklıkla karıştırılan kavramlar içermektedir.
 - **S2, Bilgisayar Ağları (OSI modeli):** Çok sayıda teknik terim ve sıralama bilgisi içermektedir.
@@ -103,7 +103,7 @@ Her senaryoda ayrıca 2-3 adet "notlara soru sorma" testi bulunmaktadır. Bu sor
 
 ### 6.2 Değerlendirme metrikleri
 
-Sonuçların tutarlı ve tekrarlanabilir biçimde karşılaştırılabilmesi için bir değerlendirme scripti geliştirdim (`evaluation/degerlendir.py`). Script, tüm senaryoları tüm prompt versiyonlarıyla çalıştırmakta ve aşağıdaki metrikleri otomatik olarak hesaplamaktadır:
+Sonuçların tutarlı ve tekrarlanabilir biçimde karşılaştırılabilmesi için bir değerlendirme scripti geliştirilmiştir (`evaluation/degerlendir.py`). Script, tüm senaryoları tüm prompt versiyonlarıyla çalıştırmakta ve aşağıdaki metrikleri otomatik olarak hesaplamaktadır:
 
 - **JSON geçerliliği:** Çıktının JSON olarak ayrıştırılıp ayrıştırılamadığı.
 - **Şema uyumu:** Tüm kuralları (4 farklı seçenek, geçerli doğru cevap, açıklama, alıntı, zorluk ve bilişsel düzey) sağlayan soruların oranı.
@@ -135,7 +135,7 @@ Testler `openai/gpt-oss-120b` modeliyle gerçekleştirilmiştir. Tüm tablolar `
 Tablodan elde edilen bulgular şunlardır:
 
 - **v1 hiçbir senaryoda kullanılabilir çıktı üretmemiştir.** Soruların içeriği makul olsa da Markdown başlıkları ve kalın yazılmış seçeneklerle serbest metin olarak döndüğünden uygulama tarafından quize dönüştürülememiştir.
-- **v2 her testte JSON üretmiş, ancak iki sorun göstermiştir.** Birincisi, doğru cevaplar 6 testin 5'inde D seçeneğine hiç düşmemiş ve çoğunlukla B ile C seçeneklerinde toplanmıştır. İkincisi, şema hatalarının tamamı aynı kaynaktan gelmiştir: Model "anlama" değerini "anlamaya" veya "anlam̧a" biçiminde yazmıştır. Bu durum, derste ele alınan Türkçe eklerin token'lara bölünmesinden kaynaklanan sorunlarla örtüşmektedir.
+- **v2 her testte JSON üretmiş, ancak iki sorun göstermiştir.** Birincisi, doğru cevaplar 6 testin 5'inde D seçeneğine hiç düşmemiş ve çoğunlukla B ile C seçeneklerinde toplanmıştır. İkincisi, şema hatalarının tamamı aynı kaynaktan gelmiştir: Model "anlama" değerini "anlamaya" veya "anlam̧a" biçiminde yazmıştır. Bu durum, Türkçe eklerin token'lara bölünmesinden kaynaklanan sorunlarla örtüşmektedir.
 - **v3, 6 testin 2'sinde sonuç döndürememiştir.** Dikkat çekici olan, modelin ürettiği soruların aslında nitelikli olmasıdır. Ancak Groq'un strict modu, testlerden birinde bozuk bir tırnak işareti, diğerinde ise "anlama" yerine "anlam" yazılması nedeniyle yanıtın tamamını `json_validate_failed` hatasıyla reddetmiştir. Bu bulgu, strict modun şemaya uyumu her koşulda garanti ettiği varsayımının pratikte geçerli olmadığını göstermektedir.
 - **v4 bu sorunları gidermiştir.** v4, 6 testin tamamında çıktı üretmiş, şema uyumu %97'ye yükselmiş ve hiçbir soru aynı alıntıya dayanmamıştır. S6 senaryosunda Groq iki kez şema hatası döndürmüş, ancak v4'e eklenen yedek mod devreye girerek quizin üretilmesini sağlamıştır. Geriye kalan tek hata, S2'deki bir soruda iki seçeneğin aynı olmasıdır ("Bit – Çerçeve – Paket – Segment – Veri"); bu hata doğrulama modülü tarafından tespit edilmiştir.
 - **Prompt zinciri en güvenilir sonucu vermiş, ancak en yüksek maliyete sahip olmuştur.** Zincir her testte şemaya tam uyum sağlamış ve denetim adımı bazı soruları düzeltmiştir (örneğin "Soru 3'te doğru cevap harfi A'ya değiştirildi"). Buna karşılık tek adımlı üretime göre yaklaşık 3 kat daha fazla token harcamış ve yaklaşık 4 kat daha uzun sürmüştür.
@@ -173,11 +173,11 @@ Bu, projenin en belirgin sonucudur. RAG kullanılmadığında model, notlarda ye
 
 ## 8. Prompt optimizasyonu
 
-Prompt optimizasyonunda derste ele alınan döngüyü izledim: Önce iyi bir çıktının sağlaması gereken koşulları belirledim, ardından promptu yazıp test ettim, hataları sınıflandırdım, promptu düzelttim ve testi tekrarladım.
+Prompt optimizasyonunda şu döngü izlenmiştir: Önce iyi bir çıktının sağlaması gereken koşullar belirlenmiş, ardından prompt yazılıp test edilmiş, hatalar sınıflandırılmış, prompt düzeltilmiş ve test tekrarlanmıştır.
 
 **v1'den v2'ye:** İlk versiyonda modele yalnızca "Bu notlardan 5 soru yaz" talimatı verilmiştir. Sorular okunabilir olsa da serbest metin biçiminde olduğundan uygulama tarafından ayrıştırılamamış; doğru cevap ve açıklama da her zaman verilmemiştir. v2'de modele bir rol tanımlanmış, bir JSON şablonu eklenmiş ve JSON modu etkinleştirilmiştir. Bu değişiklikle çıktı ayrıştırılabilir hale gelmiş ve quiz arayüzde çalışmaya başlamıştır.
 
-**v2'den v3'e:** v2'de çıktı JSON formatında olsa da doğru cevaplar B ve C seçeneklerinde toplanmış, bazı alanlar şemadan sapmış ve notun içindeki talimatlara karşı bir koruma bulunmamıştır. v3'te dersteki şablonun tamamı uygulanmıştır: kısıtlar (cevap harflerinin dengeli dağıtılması, "Hepsi/Hiçbiri" seçeneklerinin yasaklanması), zorunlu kaynak alıntısı, iyi ve kötü örnek, strict JSON şeması, yetersiz not durumunda uyarı verilmesi ve notların etiketler arasına alınarak içlerindeki talimatların uygulanmaması kuralı. Testlerde cevap dağılımı dengelenmiş, ancak strict mod 2 testte yanıtı tamamen reddetmiştir.
+**v2'den v3'e:** v2'de çıktı JSON formatında olsa da doğru cevaplar B ve C seçeneklerinde toplanmış, bazı alanlar şemadan sapmış ve notun içindeki talimatlara karşı bir koruma bulunmamıştır. v3'te prompt şablonunun tamamı uygulanmıştır: kısıtlar (cevap harflerinin dengeli dağıtılması, "Hepsi/Hiçbiri" seçeneklerinin yasaklanması), zorunlu kaynak alıntısı, iyi ve kötü örnek, strict JSON şeması, yetersiz not durumunda uyarı verilmesi ve notların etiketler arasına alınarak içlerindeki talimatların uygulanmaması kuralı. Testlerde cevap dağılımı dengelenmiş, ancak strict mod 2 testte yanıtı tamamen reddetmiştir.
 
 **v3'ten v4'e (test sonuçlarına dayalı iyileştirme):** İlk test turunda tespit edilen üç sorunu gidermek amacıyla v4 hazırlanmıştır:
 1. *Groq'un strict modunun yanıtı reddetmesi.* v4 önce strict modda denemekte, şema hatası alınması durumunda bir kez daha denemekte, yine başarısız olursa JSON moduna geçmektedir. Şema kontrolü Python tarafında ayrıca yapıldığından hatalı bir soru kullanıcıya ulaşmamaktadır. Bu değişiklikle başarı oranı 4/6'dan 6/6'ya yükselmiştir.
@@ -186,11 +186,11 @@ Prompt optimizasyonunda derste ele alınan döngüyü izledim: Önce iyi bir ç�
 
 v4 iki yeni sorunu da ortaya çıkarmıştır (S4'te yarıda kesilen özet ve S6'da başarılı olan injection). Bu sorunlar 10. bölümde sınırlılık olarak ele alınmıştır.
 
-**Tek adımdan prompt zincirine:** Tek bir prompta kavram belirleme, soru yazma ve kontrol etme görevlerinin birlikte yüklenmesi, derste belirtilen "Bir prompt birden fazla bağımsız görev içerdiğinde model bazı görevleri atlayabilir veya yüzeysel işleyebilir" ilkesiyle çelişmektedir. Bu nedenle görev üç adıma bölünmüş ve son adıma bir denetim aşaması eklenmiştir. Bu yaklaşımın maliyeti yaklaşık üç kat daha fazla token ve süredir.
+**Tek adımdan prompt zincirine:** Tek bir prompta kavram belirleme, soru yazma ve kontrol etme görevlerinin birlikte yüklenmesi, "Bir prompt birden fazla bağımsız görev içerdiğinde model bazı görevleri atlayabilir veya yüzeysel işleyebilir" ilkesiyle çelişmektedir. Bu nedenle görev üç adıma bölünmüş ve son adıma bir denetim aşaması eklenmiştir. Bu yaklaşımın maliyeti yaklaşık üç kat daha fazla token ve süredir.
 
 **Notlara soru sorma (v1'den v2'ye):** İlk versiyonda model notları görmeden kendi bilgisiyle yanıt vermektedir. v2'de RAG eklenmiş, modelden yalnızca bulunan parçalara dayanarak yanıt vermesi istenmiş, sabit bir red cümlesi tanımlanmış ve atıf yapması istenmiştir.
 
-Bu süreçten edindiğim en önemli çıkarım, bir promptun niteliğinin ancak sistematik testlerle anlaşılabileceğidir. v3'ü hazırlarken en iyi versiyon olduğunu düşünüyordum; ancak testlerde iki senaryoda hiç sonuç üretmediği görüldü. Benzer şekilde, değerlendirme metriklerinin de yanılabileceği ortaya çıktı: v2'nin uydurduğu sorular ilk metrik seti tarafından tespit edilememişti.
+Bu süreçten elde edilen en önemli çıkarım, bir promptun niteliğinin ancak sistematik testlerle anlaşılabileceğidir. Tasarım aşamasında en kapsamlı versiyon olarak değerlendirilen v3'ün, testlerde iki senaryoda hiç sonuç üretmediği gözlemlenmiştir. Benzer şekilde, değerlendirme metriklerinin de yanılabileceği görülmüştür: v2'nin uydurduğu sorular ilk metrik seti tarafından tespit edilememiştir.
 
 ## 9. Uygulama ve kullanıcı arayüzü
 
@@ -224,4 +224,4 @@ Her sonucun altında yer alan "Kullanılan promptlar ve ham çıktılar" bölüm
 
 ## Ek: Yapay zeka araçlarının kullanımı
 
-Ödev yönergesinde vibe coding ve üretken yapay zeka araçlarının kullanımına izin verilmiştir. Bu doğrultuda kodun ve dokümantasyonun hazırlanmasında yapay zeka destekli bir kodlama asistanından yararlandım. Tasarım kararları, prompt versiyonları ve test sonuçlarının yorumu tarafımca incelenmiş ve doğrulanmıştır.
+Ödev yönergesinde vibe coding ve üretken yapay zeka araçlarının kullanımına izin verilmiştir. Bu doğrultuda kodun ve dokümantasyonun hazırlanmasında yapay zeka destekli bir kodlama asistanından yararlanılmıştır. Tasarım kararları, prompt versiyonları ve test sonuçlarının yorumu proje sahibi tarafından incelenmiş ve doğrulanmıştır.
