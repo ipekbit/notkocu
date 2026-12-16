@@ -29,6 +29,20 @@ NotKoçu, öğrencinin kendi ders notlarını (PDF/TXT ya da yapıştırılmış
 
 Ayrıntılı versiyon geçmişi: [`prompts/README.md`](prompts/README.md). Proje raporu: [`docs/RAPOR.md`](docs/RAPOR.md).
 
+## Öne çıkan sonuçlar
+
+Testler 6 senaryoda (4 farklı ders, çok kısa bir not ve içine gizli talimat yerleştirilmiş bir not) `openai/gpt-oss-120b` ile yapıldı. Ayrıntılar: [`docs/RAPOR.md`](docs/RAPOR.md) ve [`evaluation/sonuclar/`](evaluation/sonuclar/openai_gpt-oss-120b/ozet_tablo.md).
+
+| | v1 | v2 | v3 | v4 | Zincir |
+|---|---|---|---|---|---|
+| Quiz: JSON geçerli | 0/6 | 6/6 | 4/6 | 6/6 | 6/6 |
+| Quiz: şema uyumu | %0 | %87 | %67 | %97 | %100 |
+| Quiz: aynı alıntıya dayanan soru | 0 | 7 | 0 | 0 | 1 |
+
+- **Notlara Sor:** RAG olmadan model notlarda olmayan 6 sorunun 6'sında cevap uydurdu; RAG ile 6'sında da "Bu bilgi notlarında yer almıyor." dedi.
+- **Kısa not:** 3 cümlelik nottan 10 soru istendiğinde v2 10 soru uydurdu, v4 3 soru üretip uyarı verdi.
+- **Özet:** v4'teki somut kelime sınırıyla özetler notun ~%60'ına indi (v3'te nottan uzundu).
+
 ## Model
 
 **Groq API** üzerinden **`openai/gpt-oss-120b`** (derste kullanılan Groq altyapısı, ücretsiz katman). Llama 3.x modelleri Groq ücretsiz katmanında Ağustos 2026'da kapatıldığı için Groq'un önerdiği yerine geçen model seçildi. Bu model strict JSON Schema'yı da destekliyor. Karşılaştırma için `openai/gpt-oss-20b` ve `qwen/qwen3.8-27b` de arayüzden seçilebilir.
