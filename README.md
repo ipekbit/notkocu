@@ -11,12 +11,12 @@ NotKoçu, öğrencinin kendi ders notlarını (PDF/TXT ya da yapıştırılmış
 
 ## Problem
 
-Öğrenciler sınava hazırlanırken notlarını tekrar tekrar okur ama kendilerini test edecek soru bulamazlar. Genel amaçlı sohbet botları ise (1) sorularda notlarda olmayan bilgiler uydurabilir, (2) dersin kapsamı dışına çıkabilir, (3) çıktıyı her seferinde farklı biçimde verir. NotKoçu, soruları **yalnızca öğrencinin notlarına dayandıran**, her sorunun kaynağını gösteren ve çıktısı otomatik doğrulanan bir çalışma asistanıdır.
+Öğrenciler sınava hazırlanırken notlarını tekrar tekrar okur ama kendilerini test edecek soru bulamazlar. Genel amaçlı sohbet botları ise (1) sorularda notlarda olmayan bilgiler uydurabilir, (2) dersin kapsamı dışına çıkabilir, (3) çıktıyı her seferinde farklı biçimde verir. NotKoçu, soruları yalnızca öğrencinin notlarına dayandıran, her sorunun kaynağını gösteren ve çıktısı otomatik doğrulanan bir çalışma asistanıdır.
 
 ## Kullanılan Prompt Engineering teknikleri
 
 | Teknik | Nerede |
-|---|
+|---|---|
 | System prompt tasarımı | Tüm v2/v3 promptları, ders şablonu: ROL / GÖREV / BAĞLAM / KISITLAR / ÇIKTI FORMATI / ÖRNEKLER / BAŞARI KRİTERİ |
 | Zero-shot | `quiz_v1`, `ozet_v1`, `quiz_v2` |
 | Role prompting | Öğretim asistanı, ölçme-değerlendirme uzmanı, denetleyici editör rolleri |
@@ -45,7 +45,7 @@ Testler 6 senaryoda (4 farklı ders, çok kısa bir not ve içine gizli talimat 
 
 ## Model
 
-**Groq API** üzerinden **`openai/gpt-oss-120b`** (derste kullanılan Groq altyapısı, ücretsiz katman). Llama 3.x modelleri Groq ücretsiz katmanında Ağustos 2026'da kapatıldığı için Groq'un önerdiği yerine geçen model seçildi. Bu model strict JSON Schema'yı da destekliyor. Karşılaştırma için `openai/gpt-oss-20b` ve `qwen/qwen3.8-27b` de arayüzden seçilebilir.
+**Groq API** üzerinden **`openai/gpt-oss-120b`**. Llama 3.x modelleri Groq ücretsiz katmanında Ağustos 2026'da kapatıldığı için Groq'un önerdiği yerine geçen model seçildi. Bu model strict JSON Schema'yı da destekliyor. Karşılaştırma için `openai/gpt-oss-20b` ve `qwen/qwen3.8-27b` de arayüzden seçilebilir.
 
 ## Kurulum
 
