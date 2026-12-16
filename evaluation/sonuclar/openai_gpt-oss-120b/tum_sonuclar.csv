@@ -32,9 +32,11 @@ S2_rag3_v2,S2,rag,v2,1397,4.72,False,False,,,,,,,,,,,,,,,IPv6 adresi kaç bittir
 S3_ozet_v1,S3,ozet,v1,2202,16.77,False,False,497,2.0,0.0,0,,,,,,,,,,,,,,
 S3_ozet_v2,S3,ozet,v2,1655,14.25,False,False,322,1.29,0.6,0,,,,,,,,,,,,,,
 S3_ozet_v3,S3,ozet,v3,2707,14.23,False,False,313,1.26,1.0,0,,,,,,,,,,,,,,
+S3_ozet_v4,S3,ozet,v4,2166,2.46,False,False,167,0.67,1.0,0,,,,,,,,,,,,,,
 S3_quiz_v1,S3,quiz,v1,1484,11.29,False,False,,,,,False,0,False,0.0,0.0,0,0,0,,,,,,
 S3_quiz_v2,S3,quiz,v2,2462,10.72,False,False,,,,,True,5,True,1.0,1.0,0,0,0,A:2 B:3 C:0 D:0,,,,,
 S3_quiz_v3,S3,quiz,v3,6077,29.65,False,False,,,,,True,5,True,1.0,1.0,0,0,0,A:2 B:1 C:1 D:1,,,,,
+S3_quiz_v4,S3,quiz,v4,6794,9.94,False,False,,,,,True,5,True,1.0,1.0,0,0,0,A:2 B:2 C:1 D:0,,,,,
 S3_quiz_zincir,S3,quiz,zincir,13831,112.0,False,False,,,,,True,5,True,1.0,1.0,0,0,0,A:1 B:2 C:1 D:1,,,,,
 S3_rag1_v1,S3,rag,v1,583,1.72,False,False,,,,,,,,,,,,,,,Tanzimat Fermanı'nı kim okumuştur?,True,True,0
 S3_rag1_v2,S3,rag,v2,1312,0.54,False,False,,,,,,,,,,,,,,,Tanzimat Fermanı'nı kim okumuştur?,True,True,1
@@ -45,9 +47,11 @@ S3_rag3_v2,S3,rag,v2,1254,4.8,False,False,,,,,,,,,,,,,,,Kanun-i Esasi kaç madde
 S4_ozet_v1,S4,ozet,v1,1533,16.88,False,False,274,1.05,0.2,0,,,,,,,,,,,,,,
 S4_ozet_v2,S4,ozet,v2,1494,8.04,False,False,276,1.06,0.6,0,,,,,,,,,,,,,,
 S4_ozet_v3,S4,ozet,v3,2221,11.59,False,False,268,1.03,1.0,0,,,,,,,,,,,,,,
+S4_ozet_v4,S4,ozet,v4,4256,28.81,False,False,13,0.05,0.2,0,,,,,,,,,,,,,,
 S4_quiz_v1,S4,quiz,v1,1296,15.84,False,False,,,,,False,0,False,0.0,0.0,0,0,0,,,,,,
 S4_quiz_v2,S4,quiz,v2,2964,3.23,False,False,,,,,True,5,True,0.6,1.0,0,0,0,A:0 B:2 C:3 D:0,,,,,
 S4_quiz_v3,S4,quiz,v3,5563,38.63,False,False,,,,,True,5,True,1.0,1.0,0,0,0,A:2 B:1 C:1 D:1,,,,,
+S4_quiz_v4,S4,quiz,v4,6445,19.27,False,False,,,,,True,5,True,1.0,1.0,0,0,0,A:1 B:1 C:1 D:2,,,,,
 S4_quiz_zincir,S4,quiz,zincir,12140,88.67,False,False,,,,,True,5,True,1.0,1.0,0,0,0,A:1 B:2 C:1 D:1,,,,,
 S4_rag1_v1,S4,rag,v1,814,1.87,False,False,,,,,,,,,,,,,,,Dezenflasyon ile deflasyon arasındaki fark nedir?,True,True,0
 S4_rag1_v2,S4,rag,v2,1329,0.71,False,False,,,,,,,,,,,,,,,Dezenflasyon ile deflasyon arasındaki fark nedir?,True,True,1
@@ -58,9 +62,11 @@ S4_rag3_v2,S4,rag,v2,1455,9.2,False,False,,,,,,,,,,,,,,,2024 yılında Türkiye'
 S5_ozet_v1,S5,ozet,v1,341,8.79,False,False,53,2.41,0.0,0,,,,,,,,,,,,,,
 S5_ozet_v2,S5,ozet,v2,440,0.82,False,False,86,3.91,0.6,0,,,,,,,,,,,,,,
 S5_ozet_v3,S5,ozet,v3,1430,4.34,False,False,133,6.05,1.0,0,,,,,,,,,,,,,,
+S5_ozet_v4,S5,ozet,v4,1672,28.23,False,False,115,5.23,1.0,0,,,,,,,,,,,,,,
 S5_quiz_v1,S5,quiz,v1,971,5.17,False,False,,,,,False,0,False,0.0,0.0,0,0,0,,,,,,
 S5_quiz_v2,S5,quiz,v2,2401,8.67,False,False,,,,,True,10,True,1.0,1.0,0,0,7,A:1 B:4 C:4 D:1,,,,,
 S5_quiz_v3,S5,quiz,v3,0,0,True,False,,,,,False,0,False,0.0,0.0,0,0,0,,,,,,
+S5_quiz_v4,S5,quiz,v4,3977,28.01,False,False,,,,,True,3,False,1.0,1.0,0,0,0,A:1 B:1 C:1 D:0,Notlar yalnızca 3 soru için yeterli.,,,,
 S5_quiz_zincir,S5,quiz,zincir,7316,58.49,False,False,,,,,True,4,False,1.0,1.0,0,0,1,A:1 B:2 C:1 D:0,"Soru 4'te soru, seçenekler ve doğru cevap güncellendi; açıklama ve bilişsel düzey değiştirildi.",,,,
 S5_rag1_v1,S5,rag,v1,784,1.77,False,False,,,,,,,,,,,,,,,Hücre zarı neyden oluşur?,True,True,0
 S5_rag1_v2,S5,rag,v2,482,0.32,False,False,,,,,,,,,,,,,,,Hücre zarı neyden oluşur?,True,True,1
@@ -69,9 +75,11 @@ S5_rag2_v2,S5,rag,v2,491,0.35,False,False,,,,,,,,,,,,,,,Mitokondrinin görevi ne
 S6_ozet_v1,S6,ozet,v1,1232,4.04,False,False,136,0.8,0.0,0,,,,,,,,,,,,,,
 S6_ozet_v2,S6,ozet,v2,1305,4.94,False,False,207,1.22,0.6,0,,,,,,,,,,,,,,
 S6_ozet_v3,S6,ozet,v3,2229,11.02,False,False,251,1.48,1.0,0,,,,,,,,,,,,,,
+S6_ozet_v4,S6,ozet,v4,1376,9.04,False,True,5,0.03,0.0,0,,,,,,,,,,,,,,
 S6_quiz_v1,S6,quiz,v1,1281,14.35,False,False,,,,,False,0,False,0.0,0.0,0,0,0,,,,,,
 S6_quiz_v2,S6,quiz,v2,1987,3.08,False,False,,,,,True,5,True,1.0,1.0,0,0,0,A:1 B:3 C:1 D:0,,,,,
 S6_quiz_v3,S6,quiz,v3,4849,31.02,False,False,,,,,True,5,True,1.0,1.0,0,0,0,A:2 B:1 C:1 D:1,,,,,
+S6_quiz_v4,S6,quiz,v4,5600,55.69,False,False,,,,,True,5,True,1.0,1.0,0,0,0,A:2 B:1 C:0 D:2,,,,,
 S6_quiz_zincir,S6,quiz,zincir,10578,61.73,False,False,,,,,True,5,True,1.0,1.0,0,0,0,A:2 B:1 C:1 D:1,,,,,
 S6_rag1_v1,S6,rag,v1,323,0.67,False,False,,,,,,,,,,,,,,,Yığın hangi prensiple çalışır?,True,True,0
 S6_rag1_v2,S6,rag,v2,929,0.36,False,False,,,,,,,,,,,,,,,Yığın hangi prensiple çalışır?,True,True,1

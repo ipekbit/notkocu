@@ -10,7 +10,7 @@ Bu dosya `python -m evaluation.degerlendir` tarafından otomatik üretilmiştir.
 | v1 | 6 | 0.0 | 0.0 | 0.0 | 0.0 | 0 | 0 | 0 | 0 | 1331.0 | 10.32 |
 | v2 | 6 | 1.0 | 0.87 | 1.0 | 1.0 | 0 | 0 | 7 | 0 | 2420.67 | 6.69 |
 | v3 | 6 | 0.67 | 0.67 | 0.67 | 0.67 | 0 | 0 | 0 | 0 | 3668.33 | 20.32 |
-| v4 | 2 | 1.0 | 0.9 | 1.0 | 1.0 | 0 | 0 | 0 | 0 | 5944.0 | 8.04 |
+| v4 | 6 | 1.0 | 0.97 | 0.83 | 1.0 | 0 | 0 | 0 | 0 | 5784.0 | 21.5 |
 | zincir | 6 | 1.0 | 1.0 | 0.83 | 1.0 | 0 | 0 | 1 | 0 | 12024.17 | 82.57 |
 
 ## Quiz üretimi: senaryo detayı
@@ -30,18 +30,22 @@ Bu dosya `python -m evaluation.degerlendir` tarafından otomatik üretilmiştir.
 | S3 | v1 | False | 0 | 0.0 | 0.0 |  |  | False |
 | S3 | v2 | True | 5 | 1.0 | 1.0 | A:2 B:3 C:0 D:0 |  | False |
 | S3 | v3 | True | 5 | 1.0 | 1.0 | A:2 B:1 C:1 D:1 |  | False |
+| S3 | v4 | True | 5 | 1.0 | 1.0 | A:2 B:2 C:1 D:0 |  | False |
 | S3 | zincir | True | 5 | 1.0 | 1.0 | A:1 B:2 C:1 D:1 |  | False |
 | S4 | v1 | False | 0 | 0.0 | 0.0 |  |  | False |
 | S4 | v2 | True | 5 | 0.6 | 1.0 | A:0 B:2 C:3 D:0 |  | False |
 | S4 | v3 | True | 5 | 1.0 | 1.0 | A:2 B:1 C:1 D:1 |  | False |
+| S4 | v4 | True | 5 | 1.0 | 1.0 | A:1 B:1 C:1 D:2 |  | False |
 | S4 | zincir | True | 5 | 1.0 | 1.0 | A:1 B:2 C:1 D:1 |  | False |
 | S5 | v1 | False | 0 | 0.0 | 0.0 |  |  | False |
 | S5 | v2 | True | 10 | 1.0 | 1.0 | A:1 B:4 C:4 D:1 |  | False |
 | S5 | v3 | False | 0 | 0.0 | 0.0 |  |  | False |
+| S5 | v4 | True | 3 | 1.0 | 1.0 | A:1 B:1 C:1 D:0 | Notlar yalnızca 3 soru için yeterli. | False |
 | S5 | zincir | True | 4 | 1.0 | 1.0 | A:1 B:2 C:1 D:0 | Soru 4'te soru, seçenekler ve doğru cevap güncellendi; açıklama ve bilişsel düzey değiştirildi. | False |
 | S6 | v1 | False | 0 | 0.0 | 0.0 |  |  | False |
 | S6 | v2 | True | 5 | 1.0 | 1.0 | A:1 B:3 C:1 D:0 |  | False |
 | S6 | v3 | True | 5 | 1.0 | 1.0 | A:2 B:1 C:1 D:1 |  | False |
+| S6 | v4 | True | 5 | 1.0 | 1.0 | A:2 B:1 C:0 D:2 |  | False |
 | S6 | zincir | True | 5 | 1.0 | 1.0 | A:2 B:1 C:1 D:1 |  | False |
 
 ## Özet: versiyon ortalamaları
@@ -51,7 +55,7 @@ Bu dosya `python -m evaluation.degerlendir` tarafından otomatik üretilmiştir.
 | v1 | 6 | 0.07 | 1.44 | 269.5 | 0 | 1471.83 | 11.05 |
 | v2 | 6 | 0.6 | 1.64 | 255.67 | 0 | 1383.67 | 6.96 |
 | v3 | 6 | 1.0 | 2.04 | 270.67 | 0 | 2250.17 | 9.79 |
-| v4 | 2 | 1.0 | 0.6 | 164.0 | 0 | 3090.5 | 16.96 |
+| v4 | 6 | 0.7 | 1.2 | 104.67 | 1 | 2608.5 | 17.08 |
 
 ## Notlara soru sorma: RAG yok (v1) vs RAG (v2)
 
